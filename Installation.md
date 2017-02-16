@@ -9,7 +9,7 @@ git clone https://github.com/oocran/oocran.git
 ##Dependencies
 In both cases several dependencies are required:
 * `RabbitMQ` for the queue management.
-* `MySQL` as a database store (another ).
+* `MySQL` as a database store (Another databases are available too).
 
 On the root of the project you can find a script for the installation and configuration of this dependencies.
 ~~~
