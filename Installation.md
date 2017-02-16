@@ -38,3 +38,4 @@ On your favorite browser introduce the following url [http://localhost:8000](htt
 username: admin
 password: oocran
 ~~~
+Once OOCRAN is running you can start to test it! Follow the instructions on [Get started page](https://github.com/oocran/oocran/wiki/Get-Started)!
