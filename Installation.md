@@ -32,7 +32,8 @@ Then you can launch OOCRAN executing:
 ~~~
 ./launch
 ~~~
-On your favorite browser introduce the following url http://localhost:8000 the default credentials are:
+On your favorite browser introduce the following url http://localhost:8000(http://localhost:8000)
+ the default credentials are:
 ~~~
 username: admin
 password: oocran
