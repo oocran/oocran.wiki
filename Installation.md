@@ -11,11 +11,14 @@ In both cases several dependencies are required:
 * `RabbitMQ` for the queue management.
 * `MySQL` as a database store (Another databases are available too).
 
-On the root of the project you can find a script for the installation and configuration of this dependencies.
+Those components are typically installed as part of the bootstrap installation scripts provided.
 ~~~
 cd oocran
 ./dependencies.sh
 ~~~
+
+##Technical Requirements
+In orther to execute OOCRAN is necessary at least one Virtualized Infrastructure Manager (VIM). OOCRAN provides APIs for the interaction with OpenStack (>= release Mitaka). The installation of OpenStack can be done following the [OpenStack manual](https://docs.openstack.org/mitaka/install-guide-ubuntu/index.html) or using [OPNFV](https://www.opnfv.org/software/downloads).  
 
 ##Installation
 Once dependencies are correctly installed you can start the OOCRAN installation. If you are interested on installed it on a virtualenv please follow this steps, if not avoid the first instructions:
