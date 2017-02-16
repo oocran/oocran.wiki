@@ -23,7 +23,7 @@ Once dependencies are correctly installed you can start the OOCRAN installation.
 virtualenv oocran
 source bin/active
 ~~~
-Into the virtualenv or your favorite folder execute the following commands:
+Into the virtualenv or your favorite folder download the OOCRAN source code and execute the following commands:
 ~~~
 chmod +x setup
 ./setup
@@ -33,7 +33,7 @@ Then you can launch OOCRAN executing:
 ./launch
 ~~~
 On your favorite browser introduce the following url http://localhost:8000 the default credentials are:
+~~~
 username: admin
 password: oocran
-
-~~~ 
+~~~
