@@ -2,7 +2,7 @@ OOCRAN is a developed in python using Django framework therefore it can be insta
 
 Moreover we are provide a DockerFile in order to launch OOCRAN into a Docker container.
 
-##Run OOCRAN into a Docker Container
+##OOCRAN into Docker Container
 This repository has a Dockerfile that can be used to create a container that build and start OOCRAN. You need a linux with working docker installation to use it.
 
 To build the container:
