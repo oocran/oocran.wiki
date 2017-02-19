@@ -1,1 +1,1 @@
-get started
+In this quick tutorial will launch a BBUs Pool which will process LTE signals.
