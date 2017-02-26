@@ -20,5 +20,10 @@
 ###Jumper Installation
 
 ###Install Plugins
+~~~
+ssh root@<ip>
+cd /opt/opnfv/
+fuel plugins --install <plugin-name>
+~~~
 
 ###Create Environment 
