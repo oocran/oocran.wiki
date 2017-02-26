@@ -9,16 +9,16 @@
 | Compute 2 | 48       | 32GB | 1 TB    | 2          |
 
 ###Roles
-| Name      | Roles                                     |
-| --------- |------------------------------------------:|
-| Front-end | Router,OOCRAN, DNS Server, Apache Server  |
-| Controller| OpenStack Controller, ONOS, Telemetry     |
-| Computes  | OpenStack Compute, CEPH OSD Node          |
+| Name      | Roles                                 |
+| --------- |--------------------------------------:|
+| Front-end | Router,OOCRAN,Apache Server           |
+| Controller| OpenStack Controller, ONOS, Telemetry |
+| Computes  | OpenStack Compute, CEPH OSD Node      |
  
 ###Network
 
 ###Jumper Installation
 
-###Install plugins
+###Install Plugins
 
 ###Create Environment 
