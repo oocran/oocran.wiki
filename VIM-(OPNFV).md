@@ -19,4 +19,6 @@
 
 ###Jumper Installation
 
+###Install plugins
+
 ###Create Environment 
