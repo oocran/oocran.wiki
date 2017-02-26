@@ -11,7 +11,7 @@
 ###Roles
 | Name      | Roles                                 |
 | --------- |:-------------------------------------:|
-| Front-End | Router,OOCRAN, Apache Server          |
+| Front-End | Router, OOCRAN, Apache Server          |
 | Controller| OpenStack Controller, ONOS, Telemetry |
 | Computes  | OpenStack Compute, CEPH OSD Node      |
  
