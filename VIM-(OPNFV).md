@@ -78,4 +78,8 @@ On the storage backend select Ceph like the below image.
 Then select the extra services.
 ![extra services](http://oocran.dynu.com/assets/opnfv/create_env/aditional-7d9485a4ba7e0e11a7f5272c3bcb39c2e260f105725d289d251938669319e5b3.png)
 
+Finally click Next and Finish!
+
 ####Configure Environment 
+
+Once the previous subsections are completed, you can click on the new environment (VIM) and configured it.
