@@ -5,7 +5,7 @@ For the installation we are used [OPNFV colorado](https://www.opnfv.org/software
 
 ###Requeriments
 
-+ At least one NIC, we recommend to use 2.
++ At least one NIC, we recommend to use two.
 + All nodes must be activate PXE booting as a first option.  
  
 ###Hardware
