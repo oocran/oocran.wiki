@@ -68,7 +68,7 @@ Has hypervisor we select QEMU-KVM.
 ![compute](http://oocran.dynu.com/assets/opnfv/create_env/hypervisor-df01fd9cfb39b362f27e10c5f47a106acbc48560b96906daaac0cf3d28d31392.png)
 
 OpenStack can work with multiple SDN Controller, we will install ONOS as SDN Controller using VLAN segmentation. We select VLAN segmentation because with this option selected we can install Ironic as well.
-
+![network](http://oocran.dynu.com/assets/opnfv/create_env/net-57b101b1cab37091b19eedab067450ff84e720918cb3e32a1bac0948a3727513.png)
 
 On the storage backend select Ceph like the below image. 
 ![storage](http://oocran.dynu.com/assets/opnfv/create_env/storage-5b9dcac40b6edbf0f29e45676c73d82c83cfc21bfe9e39ede1529a79edc2de41.png)
