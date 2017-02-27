@@ -52,7 +52,7 @@ The IPs and rangs are described with more detail in the following table:
 | 192.168.10.60-254 | VM floating IPs          | OPNFV              |
 
 ###Jumper Installation
-The Jumper is a node where we will install OPNFV. Download the iso imatge from the (OPNFV webpage)[https://www.opnfv.org/software/downloads] and installed it. The requeriments are:
+The Jumper is a node where we will install OPNFV. Download the iso imatge from the [OPNFV webpage](https://www.opnfv.org/software/downloads) and installed it. The requeriments are:
 + At least one NIC.
 + At least 50 GB of free space in the hard disk.
 
