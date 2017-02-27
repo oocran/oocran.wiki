@@ -1,5 +1,6 @@
 ###About
-The most common VNF infrastructure use OpenStack as a VIM. In this tutorial we will explain our infrastructure and how to replay it. In order to make this process easier we strongly recommend use OPNFV. [OPNFV](https://www.opnfv.org/) is an open source platform that facilitate the installation of the OpenStack and SDN controller and include interesting plugins for improve the performance and monitor the infrastructure.    
+The most common VNF infrastructure use OpenStack as a VIM. In this tutorial we will explain our infrastructure and how to replay it. In order to make this process easier we strongly recommend use OPNFV. [OPNFV](https://www.opnfv.org/) is an open source platform that facilitate the installation of the OpenStack and SDN controller and include interesting plugins for improve the performance and monitor the infrastructure. 
+   
 ###Hardware
 | Name      | Num CPUs | RAM  | Storage | Interfaces |
 | --------- |:--------:| :---:| :------:| :---------:|
@@ -17,6 +18,7 @@ The most common VNF infrastructure use OpenStack as a VIM. In this tutorial we w
  
 ###Network
 The Elements of the infrastructure and the connections between them are described on the next figure:
+
 ![alt text](http://oocran.dynu.com/assets/opnfv/network-538c4d12f352e59b5c9c962d735c3b06857049224f20c81017224b1d9997ab8a.png)
 
 The networks of this infrastructure are described on the following table:
