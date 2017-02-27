@@ -1,5 +1,7 @@
 ###About
-The most common VNF infrastructure use OpenStack as a VIM. In this tutorial we will explain our infrastructure and how to replay it. In order to make this process easier we strongly recommend use OPNFV. [OPNFV](https://www.opnfv.org/) is an open source platform that facilitate the installation of the OpenStack and SDN controller and include interesting plugins for improve the performance and monitor the infrastructure. 
+The most common VNF infrastructure use OpenStack as a VIM. In this tutorial we will explain our infrastructure and how to replay it. In order to make this process easier we strongly recommend use OPNFV. [OPNFV](https://www.opnfv.org/) is an open source platform that facilitate the installation of the OpenStack and SDN controller and include interesting plugins for improve the performance and monitor the infrastructure.
+
+For the installation we are used OPNFV colorado 2.0 version. 
    
 ###Hardware
 | Name      | Num CPUs | RAM  | Storage | Interfaces |
@@ -54,4 +56,16 @@ cd /opt/opnfv/
 fuel plugins --install <plugin-name>
 ~~~
 
-###Create Environment 
+###Provision and Deploy Environment 
+#### Create Environment
+![alt text](http://oocran.dynu.com/assets/opnfv/create_env/enviornament-39f4a7ac34361a3e4020d8ed9e9b31dfb79f3ce2b524bf46786a3b31b094a15c.png)
+
+![alt text](http://oocran.dynu.com/assets/opnfv/create_env/name-322b48fd53de9545aafef48829d9e03e0a3165dbe0e8889932dd1cf0d369a957.png)
+
+![alt text](http://oocran.dynu.com/assets/opnfv/create_env/hypervisor-df01fd9cfb39b362f27e10c5f47a106acbc48560b96906daaac0cf3d28d31392.png)
+
+![alt text](http://oocran.dynu.com/assets/opnfv/create_env/net-57b101b1cab37091b19eedab067450ff84e720918cb3e32a1bac0948a3727513.png)
+
+![alt text](http://oocran.dynu.com/assets/opnfv/create_env/storage-5b9dcac40b6edbf0f29e45676c73d82c83cfc21bfe9e39ede1529a79edc2de41.png)
+
+![alt text](http://oocran.dynu.com/assets/opnfv/create_env/aditional-7d9485a4ba7e0e11a7f5272c3bcb39c2e260f105725d289d251938669319e5b3.png) 
