@@ -2,7 +2,9 @@
 The most common VNF infrastructure use OpenStack as a VIM. In this tutorial we will explain our infrastructure and how to replay it. In order to make this process easier we strongly recommend use OPNFV. [OPNFV](https://www.opnfv.org/) is an open source platform that facilitate the installation of the OpenStack and SDN controller and include interesting plugins for improve the performance and monitor the infrastructure.
 
 For the installation we are used OPNFV colorado 2.0 version. 
-   
+  
+![network](http://oocran.dynu.com/assets/opnfv/create_env/net-57b101b1cab37091b19eedab067450ff84e720918cb3e32a1bac0948a3727513.png)
+ 
 ###Hardware
 | Name      | Num CPUs | RAM  | Storage | Interfaces |
 | --------- |:--------:| :---:| :------:| :---------:|
@@ -74,4 +76,6 @@ On the storage backend select Ceph like the below image.
 ![storage](http://oocran.dynu.com/assets/opnfv/create_env/storage-5b9dcac40b6edbf0f29e45676c73d82c83cfc21bfe9e39ede1529a79edc2de41.png)
 
 Then select the extra services.
-![extra services](http://oocran.dynu.com/assets/opnfv/create_env/aditional-7d9485a4ba7e0e11a7f5272c3bcb39c2e260f105725d289d251938669319e5b3.png) 
+![extra services](http://oocran.dynu.com/assets/opnfv/create_env/aditional-7d9485a4ba7e0e11a7f5272c3bcb39c2e260f105725d289d251938669319e5b3.png)
+
+####Configure Environment 
