@@ -59,19 +59,19 @@ fuel plugins --install <plugin-name>
 ###Provision and Deploy Environment 
 #### Create Environment
 Select new Environment on the main page.
-![alt text](http://oocran.dynu.com/assets/opnfv/create_env/enviornament-39f4a7ac34361a3e4020d8ed9e9b31dfb79f3ce2b524bf46786a3b31b094a15c.png)
+![main](http://oocran.dynu.com/assets/opnfv/create_env/enviornament-39f4a7ac34361a3e4020d8ed9e9b31dfb79f3ce2b524bf46786a3b31b094a15c.png)
 
 Choose a name for the environment.
-![alt text](http://oocran.dynu.com/assets/opnfv/create_env/name-322b48fd53de9545aafef48829d9e03e0a3165dbe0e8889932dd1cf0d369a957.png)
+![name](http://oocran.dynu.com/assets/opnfv/create_env/name-322b48fd53de9545aafef48829d9e03e0a3165dbe0e8889932dd1cf0d369a957.png)
 
 Has hypervisor we select QEMU-KVM.
-![alt text](http://oocran.dynu.com/assets/opnfv/create_env/hypervisor-df01fd9cfb39b362f27e10c5f47a106acbc48560b96906daaac0cf3d28d31392.png)
+![compute](http://oocran.dynu.com/assets/opnfv/create_env/hypervisor-df01fd9cfb39b362f27e10c5f47a106acbc48560b96906daaac0cf3d28d31392.png)
 
 OpenStack can work with multiple SDN Controller, we will install ONOS as SDN Controller using VLAN segmentation. We select VLAN segmentation because with this option selected we can install Ironic as well.
-![alt text](http://oocran.dynu.com/assets/opnfv/create_env/net-57b101b1cab37091b19eedab067450ff84e720918cb3e32a1bac0948a3727513.png)
+![network](http://oocran.dynu.com/assets/opnfv/create_env/net-57b101b1cab37091b19eedab067450ff84e720918cb3e32a1bac0948a3727513.png)
 
 On the storage backend select Ceph like the below image. 
-![alt text](http://oocran.dynu.com/assets/opnfv/create_env/storage-5b9dcac40b6edbf0f29e45676c73d82c83cfc21bfe9e39ede1529a79edc2de41.png)
+![storage](http://oocran.dynu.com/assets/opnfv/create_env/storage-5b9dcac40b6edbf0f29e45676c73d82c83cfc21bfe9e39ede1529a79edc2de41.png)
 
 Then select the extra services.
-![alt text](http://oocran.dynu.com/assets/opnfv/create_env/aditional-7d9485a4ba7e0e11a7f5272c3bcb39c2e260f105725d289d251938669319e5b3.png) 
+![extra services](http://oocran.dynu.com/assets/opnfv/create_env/aditional-7d9485a4ba7e0e11a7f5272c3bcb39c2e260f105725d289d251938669319e5b3.png) 
