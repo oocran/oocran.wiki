@@ -30,7 +30,8 @@ The most common VNF infrastructure use OpenStack as a VIM. In this tutorial we w
 | IP/s              | Use             |
 | ------------------|:---------------:|
 | 10.0.2.0          | Public IP       |
-| 192.168.50.2      | Fuel IP         |
+| 192.168.50.2      | Fuel PXE IP     |
+| 192.168.10.11     | Fuel GUI        |
 | 192.168.10.1      | Gateway         |
 | 192.168.10.2-10   | USRP Ips        |
 | 192.168.10.20-50  | Nodes Ips       |
