@@ -58,7 +58,7 @@ fuel plugins --install <plugin-name>
 
 ###Provision and Deploy Environment 
 #### Create Environment
-![alt text](http://oocran.dynu.com/assets/opnfv/create_env/enviornament-39f4a7ac34361a3e4020d8ed9e9b31dfb79f3ce2b524bf46786a3b31b094a15c.png)
+![alt text](http://oocran.dynu.com/assets/opnfv/create_env/enviornament-39f4a7ac34361a3e4020d8ed9e9b31dfb79f3ce2b524bf46786a3b31b094a15c.png =100x20)
 
 ![alt text](http://oocran.dynu.com/assets/opnfv/create_env/name-322b48fd53de9545aafef48829d9e03e0a3165dbe0e8889932dd1cf0d369a957.png)
 
