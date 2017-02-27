@@ -22,6 +22,7 @@ The Elements of the infrastructure and the connections between them are describe
 ![alt text](http://oocran.dynu.com/assets/opnfv/network-538c4d12f352e59b5c9c962d735c3b06857049224f20c81017224b1d9997ab8a.png)
 
 The networks of this infrastructure are described on the following table:
+
 | Name       | CIRD             | VLAN      |
 | -----------|:----------------:| :--------:|
 | PXE        | 192.168.50.0/24  | -         |
