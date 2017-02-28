@@ -91,13 +91,19 @@ Finally click Next and Finish!
 
 Once the previous subsections are completed, you can click on the new environment (VIM) and configured it.
 
+Let's started configuring the networks that we described on the network subsection.
+
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/public-822865202138ff48ef9c8e8a285f5601513681feb79bb1092db42c81a8e4be34.png)
 
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/sto-mngmt-5745389d874a05af56f3757a96c38c033a39fc1fc1b48bd820cc3535c517bab7.png)
 
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/netron3-3ab05cca32985e3ddb1c3ba1515616f5aa6320d832493700a623d29c07e43e2d.png)
 
+On the other subsection we must activate some extra features, take care on the NTP server list (we are assigned Fuel node).
+
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/netron3-2-406fa73b857845c4ab14f3dfa0387378a2279778d6c42578a47d9aeafe1cfd58.png)
+
+We are not provide Ethernet to the nodes therefore its can not download the necessary dependencies. Fuel allows to create a local repository and make the nodes download the dependencies from this repository. It will be necessary to make some changes on the repositories list. 
 
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/netron3-3-ad3dee93c244ebbfa8ec1f3fe2a8f49d3e60defe35c8f44b96036dd6fb28be30.png)
 
@@ -105,7 +111,11 @@ Once the previous subsections are completed, you can click on the new environmen
 
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/setting-1-1e00451fbb4f8a4b622c23794735dac4279e39bd9977be763f931027e8a74ccd.png)
 
+On the storage backends change the CEPH replys.
+
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/setting-2-c1bae2cce844371fb67715d4d6e6fbf7a7abc3dd4614668de1845664eec51949.png)
+
+Finally you can activate extra plugins: 
 
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/setting-3-b206f159bb3c43ce45931f6355541127523495bdf87b5a73ab9f2e907374e72d.png)
 
