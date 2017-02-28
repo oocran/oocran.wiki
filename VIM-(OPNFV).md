@@ -93,7 +93,7 @@ Once the previous subsections are completed, you can click on the new environmen
 
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/public-822865202138ff48ef9c8e8a285f5601513681feb79bb1092db42c81a8e4be34.png)
 
-![extra services](http://oocran.dynu.com/assets/opnfv/config_env/public-822865202138ff48ef9c8e8a285f5601513681feb79bb1092db42c81a8e4be34.png)
+![extra services](http://oocran.dynu.com/assets/opnfv/config_env/sto-mngmt-5745389d874a05af56f3757a96c38c033a39fc1fc1b48bd820cc3535c517bab7.png)
 
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/netron3-3ab05cca32985e3ddb1c3ba1515616f5aa6320d832493700a623d29c07e43e2d.png)
 
