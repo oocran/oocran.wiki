@@ -99,13 +99,13 @@ Let's started configuring the networks that we described on the network subsecti
 
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/netron3-3ab05cca32985e3ddb1c3ba1515616f5aa6320d832493700a623d29c07e43e2d.png)
 
-On the other subsection we must activate some extra features, take care on the NTP server list (we are assigned Fuel node).
-
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/netron3-2-406fa73b857845c4ab14f3dfa0387378a2279778d6c42578a47d9aeafe1cfd58.png)
 
-We are not provide Ethernet to the nodes therefore its can not download the necessary dependencies. Fuel allows to create a local repository and make the nodes download the dependencies from this repository. It will be necessary to make some changes on the repositories list. 
+On the other subsection we must activate some extra features, take care on the NTP server list (we are assigned Fuel node). 
 
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/netron3-3-ad3dee93c244ebbfa8ec1f3fe2a8f49d3e60defe35c8f44b96036dd6fb28be30.png)
+
+We are not provide Ethernet to the nodes therefore its can not download the necessary dependencies. Fuel allows to create a local repository and make the nodes download the dependencies from this repository. It will be necessary to make some changes on the repositories list.
 
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/netron3-4-6283a93f891300ba38f4dee46e8f44fbfb6e956e1dce8c3958ab5cedc5307095.png)
 
