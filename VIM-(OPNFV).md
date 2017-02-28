@@ -57,6 +57,8 @@ The Jumper is a node where we will install OPNFV. Download the iso imatge from t
 + At least 50 GB of free space in the hard disk.
 
 ####Jumper Configuration
+![alt text](http://oocran.dynu.com/assets/opnfv/iso/main-845d3ae6fe3292c672edd8fc90175d0efd7b26f75bce51062a939156ad5ba4e4.png)
+
 ![alt text](http://oocran.dynu.com/assets/opnfv/iso/principal-12495a335d2fef75c89fb9ce088db95c9c1a8583a3897d51d3ee4e6ec6cfe4a1.png)
 
 ![alt text](http://oocran.dynu.com/assets/opnfv/iso/fuel_user-e03b52fffd97cceca9c94fa0f480f597fe04c20fb58f3012bfa0c154b8b86e59.png)
