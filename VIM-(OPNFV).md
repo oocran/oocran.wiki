@@ -56,9 +56,17 @@ The Jumper is a node where we will install OPNFV. Download the iso imatge from t
 + At least one NIC.
 + At least 50 GB of free space in the hard disk.
 
-####Install Plugins
+####Configure and install Plugins
+First connect with the fuel node. (password: r00tme)
 ~~~
-ssh root@<ip>
+ssh root@10.0.0.2
+~~~
+Then create a local repository where the nodes will download the dependencies. You can avoid this step if you are provide Ethernet connectivity to all nodes.
+~~~
+fuel-bootstrap build --activate
+~~~
+Finally let's install some extra plugins to Fuel.
+~~~
 cd /opt/opnfv/
 fuel plugins --install <plugin-name>
 ~~~
