@@ -56,6 +56,23 @@ The Jumper is a node where we will install OPNFV. Download the iso imatge from t
 + At least one NIC.
 + At least 50 GB of free space in the hard disk.
 
+####Jumper Configuration
+![alt text](http://oocran.dynu.com/assets/opnfv/iso/principal-12495a335d2fef75c89fb9ce088db95c9c1a8583a3897d51d3ee4e6ec6cfe4a1.png)
+
+![alt text](http://oocran.dynu.com/assets/opnfv/iso/fuel_user-e03b52fffd97cceca9c94fa0f480f597fe04c20fb58f3012bfa0c154b8b86e59.png)
+
+![alt text](http://oocran.dynu.com/assets/opnfv/iso/eth0-6eada81077ecec8a99fbf234562fa6b9b7e6285357ebf4b2111d543febb9c9fa.pngg)
+
+![alt text](http://oocran.dynu.com/assets/opnfv/iso/eth1-1ddf8c526ac40512f4e9ce6ce09515cedf580792085ff01d87c248821075d71b.png)
+
+![alt text](http://oocran.dynu.com/assets/opnfv/iso/ssh-109bbc6c6b76cb13d37e7ce1ff5dcc58c694216ea13cfb464877c275cc667b06.png)
+
+![alt text](http://oocran.dynu.com/assets/opnfv/iso/pxe-12a379d69057d59b3e6020abfde04124bbbf0c3cee0d4fc83ccaa80979d08a97.png)
+
+![alt text](http://oocran.dynu.com/assets/opnfv/iso/pass-05006589e4afed65cc4b575b4940e74b74da7d67dd6ff2b8993256233576211a.png)
+
+![alt text](http://oocran.dynu.com/assets/opnfv/iso/finish-cbd8832ac6af4fd9c93aa24c9dabede65290bcd29dd6f8417ae73911f9497307.png)
+
 ####Configure and install Plugins
 First connect with the fuel node. (password: r00tme)
 ~~~
