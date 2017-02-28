@@ -59,7 +59,7 @@ The Jumper is a node where we will install OPNFV. Download the iso imatge from t
 ####Configure and install Plugins
 First connect with the fuel node. (password: r00tme)
 ~~~
-ssh root@10.0.0.2
+ssh root@192.168.10.11
 ~~~
 Then create a local repository where the nodes will download the dependencies. You can avoid this step if you are provide Ethernet connectivity to all nodes.
 ~~~
@@ -78,7 +78,7 @@ fuel plugins --install bgpvpn-0.9-0.9.0-1.noarch.rpm
 ~~~
 
 ###Provision and Deploy Environment
-First enter to the Fuel GUI (https://10.0.0.2:8443 in this example) with the user name and password "admin".
+First enter to the Fuel GUI (https://192.168.10.11:8443 in this example) with the user name and password "admin".
 
 #### Create Environment
 Select new Environment on the main page.
