@@ -105,9 +105,9 @@ On the other subsection we must activate some extra features, take care on the N
 
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/netron3-3-ad3dee93c244ebbfa8ec1f3fe2a8f49d3e60defe35c8f44b96036dd6fb28be30.png)
 
-We are not provide Ethernet to the nodes therefore its can not download the necessary dependencies. Fuel allows to create a local repository and make the nodes download the dependencies from this repository. It will be necessary to make some changes on the repositories list.
-
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/netron3-4-6283a93f891300ba38f4dee46e8f44fbfb6e956e1dce8c3958ab5cedc5307095.png)
+
+We are not provide Ethernet to the nodes therefore its can not download the necessary dependencies. Fuel allows to create a local repository and make the nodes download the dependencies from this repository. It will be necessary to make some changes on the repositories list.
 
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/setting-1-1e00451fbb4f8a4b622c23794735dac4279e39bd9977be763f931027e8a74ccd.png)
 
