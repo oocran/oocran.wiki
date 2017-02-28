@@ -69,15 +69,15 @@ Then change the password of the Fuel GUI.
 
 On the network tag we will configure the interfaces (PXE, Public). Note: the default gateway for the PXE interface must be black.
 
-![alt text](http://oocran.dynu.com/assets/opnfv/iso/eth0-6eada81077ecec8a99fbf234562fa6b9b7e6285357ebf4b2111d543febb9c9fa.png)
-
-On security tag we will allow ssh access to all network. 
+![alt text](http://oocran.dynu.com/assets/opnfv/iso/eth0-6eada81077ecec8a99fbf234562fa6b9b7e6285357ebf4b2111d543febb9c9fa.png) 
 
 ![alt text](http://oocran.dynu.com/assets/opnfv/iso/eth1-1ddf8c526ac40512f4e9ce6ce09515cedf580792085ff01d87c248821075d71b.png)
 
-PXE tag we must select the interface where PXE will work, in this example eth1.
+On security tag we will allow ssh access to all network.
 
 ![alt text](http://oocran.dynu.com/assets/opnfv/iso/ssh-109bbc6c6b76cb13d37e7ce1ff5dcc58c694216ea13cfb464877c275cc667b06.png)
+
+PXE tag we must select the interface where PXE will work, in this example eth1.
 
 ![alt text](http://oocran.dynu.com/assets/opnfv/iso/pxe-12a379d69057d59b3e6020abfde04124bbbf0c3cee0d4fc83ccaa80979d08a97.png)
 
