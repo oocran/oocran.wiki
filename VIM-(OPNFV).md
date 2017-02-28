@@ -100,7 +100,7 @@ Then create a local repository where the nodes will download the dependencies. Y
 ~~~
 fuel-bootstrap build --activate
 ~~~
-Finally let's install some extra plugins to Fuel.
+Finally let's install some extra plugins to Fuel, you can download it from this [repository](https://www.fuel-infra.org/plugins/catalog.html).
 ~~~
 cd /opt/opnfv/
 fuel plugins --install fuel-plugin-kvm-0.9-0.9.0-1.noarch.rpm
