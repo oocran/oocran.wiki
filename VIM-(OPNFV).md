@@ -68,7 +68,13 @@ fuel-bootstrap build --activate
 Finally let's install some extra plugins to Fuel.
 ~~~
 cd /opt/opnfv/
-fuel plugins --install <plugin-name>
+fuel plugins --install fuel-plugin-kvm-0.9-0.9.0-1.noarch.rpm
+fuel plugins --install fuel-plugin-collectd-ceilometer-0.9-0.9.0-1.noarch.rpm
+fuel plugins --install fuel-plugin-ovs-0.9-0.9.0-1.noarch.rpm
+fuel plugins --install opendaylight-0.9-0.9.0-1.noarch.rpm
+fuel plugins --install onos-0.9-0.9.0-1.noarch.rpm
+fuel plugins --install tacker-0.2-0.2.0-1.noarch.rpm
+fuel plugins --install bgpvpn-0.9-0.9.0-1.noarch.rpm
 ~~~
 
 ###Provision and Deploy Environment
