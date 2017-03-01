@@ -169,3 +169,8 @@ Finally you can activate extra plugins:
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/setting-3-b206f159bb3c43ce45931f6355541127523495bdf87b5a73ab9f2e907374e72d.png)
 
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/setting-4-e5cca1798f037b991dd43bdee6f5013e3e65b15b8d464a0dc2db939ab57ace05.png)
+
+The installation will take around 30 minutes depending of your connection.
+
+###Openstack
+
