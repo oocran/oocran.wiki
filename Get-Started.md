@@ -29,3 +29,39 @@ Once the scenario was created you can click on it and see the RRH allocations an
 ![alt text](http://oocran.dynu.com/assets/get_started/rrh_allocation-4af29552ed6f10c4895c96be3eb3e3e4d7f70d6a2685dc5530a782efbfcdfb80.png)
 
 ![alt text](http://oocran.dynu.com/assets/get_started/rrhs_bands-0997d30abc5e410ddf95788cd6224f114b9474d482431d6204827aa8a3be2368.png) 
+
+Next we will log out, and log in as a new operator that we created before. Once we are log in the first step is create a new VNF, therefore click on VNF Catalog tag and then on create button.
+
+The first fields correspond to the VNF information:
+
+![alt text](http://oocran.dynu.com/assets/get_started/vnf_info-bac147f81fd7fb5b6dac93531c6537b1b2f02540a04b123486902b0c3b3e1993.png)
+
+IN this section select the hardware features.
+
+![alt text](http://oocran.dynu.com/assets/get_started/vnf_hardware-9a86b426ef88067469aa7bb3f4fe655161d5f73b110ce65204ed99bf58be2f8d.png)
+
+Finally indicate the command the OOCRAN need to ejecture in order to launch the NF. As you can see some parameter are indicated with "{{}}". This parameters will be configured by OOCRAN or by the operator once the VNF will be launched.
+
+![alt text](http://oocran.dynu.com/assets/get_started/vnf_software-f4be4ea6c9c5142503367c607149381714b317e5430b5531c6d5ebd7f1b24598.png)
+
+Next step is to create a BBU pool that give service to the scenario create before. First let move to BBU tag. There you will see the scenario that we created before.
+
+![alt text](http://oocran.dynu.com/assets/get_started/scenarios_list-b286a9df78176964a0fa62c8c9a6cbebe1a8a146fef60086960234eab9ef2ada.png)
+
+Then click on the scenario name in order to see the BBU pool allocated.
+
+![alt text](http://oocran.dynu.com/assets/get_started/scenario_bbus-e3e59a63705fa8b734dbd8a0e2e8ba9f7315093d12cbc7a96e7589999486701d.png)
+
+Click on create BBU pool and indicate a name for this pool and select the configuration file (you will have and example on the project root/examples/bbus/36000.yaml).
+
+![alt text](http://oocran.dynu.com/assets/get_started/bbu_pool-2f710d5ce402cfd267b0d955cdc52d701be874ede83fa329686bc284c52e810c.png)
+
+The BBU pool es create and multiple information will be displayed but we are not launched it. So click on Launch.
+
+![alt text](http://oocran.dynu.com/assets/get_started/bbupool_list-b357376e402b6ab46be9afe8fe7512891fba8cd7be0856b552275bb4ae7ebbd7.png)
+
+Once the process is over you can see the price increase in time but we are more instered on the radio band frequency assignation. So click on the name of the BBU pool and OOCRAN will display extra information of the each BBU.
+
+![alt text](http://oocran.dynu.com/assets/get_started/bbupool_launch-9aa209c865531d3a9103af36a88d373d707796581dc16ed1a987385a0539787a.png)
+
+![alt text](http://oocran.dynu.com/assets/get_started/bbupool_frec-972aabbd60518a9310c511a69a0f689fdf9f874f19d1cb1fe23fa652061ed9c6.png)
