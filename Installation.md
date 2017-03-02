@@ -1,9 +1,9 @@
-OOCRAN is a developed in python using Django framework therefore it can be installed into a virtualenv or into a physical computer.
+OOCRAN is developed in Python using Django framework, therefore it can be installed into a virtualenv or into a physical computer.
 
-Moreover we are provide a DockerFile in order to launch OOCRAN into a Docker container.
+Moreover, we provide a DockerFile in order to launch OOCRAN into a Docker container.
 
 ##OOCRAN into Docker Container
-This repository has a Dockerfile that can be used to create a container that build and start OOCRAN. You need a linux with working docker installation to use it.
+This repository has a DockerFile that can be used to create a container that builds and starts OOCRAN. You will need Linux with a working Docker installation to use it.
 
 To build the container:
 ~~~
@@ -15,18 +15,18 @@ To start it:
 ~~~
 docker run -d -p 8000:8000 --name oocran oocran/oocran
 ~~~
-Once the container is running you can interact with OOCRAN, please see subsection Interact with OOCRAN.
+Once the container is running you can interact with OOCRAN, please see the subsection Interact with OOCRAN.
 
 ##Download
-Download the source code form github:
+Download the source code from github:
 ~~~
 git clone https://github.com/oocran/oocran.git
 ~~~
 
 ##Dependencies
-In both cases several dependencies are required:
+In both cases the following dependencies are required:
 * `RabbitMQ` for the queue management.
-* `MySQL` as a database store (Another databases are available too).
+* `MySQL` as a database for storage (other databases are compatible, too).
 
 Those components are typically installed as part of the bootstrap installation scripts provided.
 ~~~
@@ -35,30 +35,30 @@ cd oocran
 ~~~
 
 ##Technical Requirements
-In orther to execute OOCRAN is necessary at least one Virtualized Infrastructure Manager (VIM). OOCRAN provides APIs for the interaction with OpenStack (>= release Mitaka). The installation of OpenStack can be done following the [OpenStack manual](https://docs.openstack.org/mitaka/install-guide-ubuntu/index.html) or using [OPNFV](https://www.opnfv.org/software/downloads).  
+In order to execute OOCRAN it is necessary at least one Virtualized Infrastructure Manager (VIM). OOCRAN provides APIs for the interaction with OpenStack (>= release Mitaka). The installation of OpenStack can be done following the [OpenStack manual](https://docs.openstack.org/mitaka/install-guide-ubuntu/index.html) or using [OPNFV](https://www.opnfv.org/software/downloads).  
 
 ##Installation
-Once dependencies are correctly installed you can start the OOCRAN installation. If you are interested on installed it on a virtualenv please follow this steps, if not avoid the first instructions:
+Once dependencies are correctly installed you can proceed to install OOCRAN. If you are interested in installing it on a virtualenv please follow these steps, otherwise skip the first instructions:
 ~~~
 virtualenv oocran
 source bin/active
 ~~~
-Into the virtualenv or your favorite folder download the OOCRAN source code and execute the following commands:
+Download the OOCRAN source code into the virtualenv or your path of choice and execute the following commands:
 ~~~
 chmod +x setup
 ./setup
 ~~~
 ##Launch
-Then you can launch OOCRAN executing:
+Then you can launch OOCRAN by executing:
 ~~~
 ./launch
 ~~~
 
 ##Interact with OOCRAN
-On your favorite browser introduce the following url [http://localhost:8000](http://localhost:8000)
+On your browser of choice introduce the following url [http://localhost:8000](http://localhost:8000)
  the default credentials are:
 ~~~
 username: admin
 password: oocran
 ~~~
-Once OOCRAN is running you can start to test it! Follow the instructions on [Get started page](https://github.com/oocran/oocran/wiki/Get-Started)!
+Once OOCRAN is running you can start to test it! Follow the instructions on the [Get started page](https://github.com/oocran/oocran/wiki/Get-Started)!
