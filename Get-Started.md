@@ -28,7 +28,7 @@ First, we need to indicate at least one VIM. You can do it on the VIM tag and cl
 
 ####Create Operator
 
-The next step is to create a new operator. You can do it on the operator.
+The next step is to create a new operator. You can do it on the operator tag.
 
 ![alt text](http://oocran.dynu.com/assets/get_started/create_operator-ea628fd18c85970c4e30ee14de863e431e8681ab8037bdb6279d5c23f9eae217.png)
 
