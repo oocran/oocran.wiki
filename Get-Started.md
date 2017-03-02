@@ -36,7 +36,7 @@ The first fields correspond to the VNF information:
 
 ![alt text](http://oocran.dynu.com/assets/get_started/vnf_info-bac147f81fd7fb5b6dac93531c6537b1b2f02540a04b123486902b0c3b3e1993.png)
 
-IN this section select the hardware features.
+In this section select the hardware features.
 
 ![alt text](http://oocran.dynu.com/assets/get_started/vnf_hardware-9a86b426ef88067469aa7bb3f4fe655161d5f73b110ce65204ed99bf58be2f8d.png)
 
