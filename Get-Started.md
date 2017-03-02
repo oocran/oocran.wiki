@@ -7,7 +7,7 @@ In this quick tutorial will show you how start with OOCRAN project, we will expl
 + Create a BBU pool
 + Launch the BBU pool
 
-Note: the necessary files in order to follow this tutorial are allocated on the root of the project. (OOCRAN/examples)
+**Note**: the necessary files in order to follow this tutorial are allocated on the root of the project. (OOCRAN/examples)
 
 ##Steps
 First of all you need to have OOCRAN installed, if you are not installed yet please check this [tutorial](https://github.com/oocran/oocran/wiki/Installation).
