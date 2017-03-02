@@ -1,4 +1,4 @@
-OOCRAN is developed in Python using Django framework, therefore it can be installed into a virtualenv or into a physical computer.
+OOCRAN is developed in Python using the Django framework, therefore it can be installed into a virtualenv or into a physical computer.
 
 Moreover, we provide a DockerFile in order to launch OOCRAN into a Docker container.
 
