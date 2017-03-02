@@ -34,7 +34,7 @@ The next step is to create a new operator. On the operator tag you can do it.
 
 ####Scenario definition
 
-Operator can create NVFI that give wireless service into an specif scenario. This scenarios are provided by the Infrastructure Provider (RRH allocation area). Therefore next step is to provide one scenario for the operators. You can do it on the scenarios tag. On the root of the project (OOCRAN/examples/scenarios/eetac.yaml) you will found and example.
+Operator can create NVFI that give wireless service into an specific scenario. This scenarios are provided by the Infrastructure Provider (RRH allocation area). Therefore next step is to provide one scenario for the operators. You can do it on the scenarios tag. On the root of the project (OOCRAN/examples/scenarios/eetac.yaml) you will found and example.
 
 ![alt text](http://oocran.dynu.com/assets/get_started/scenario_creation-c95916b2114f26d8c6096a2c03803fc86fe88f254682cc1d763937c4e28bf892.png)
 
@@ -44,7 +44,7 @@ Once the scenario was created you can click on it and see the RRH allocations an
 
 ![alt text](http://oocran.dynu.com/assets/get_started/rrhs_bands-0997d30abc5e410ddf95788cd6224f114b9474d482431d6204827aa8a3be2368.png) 
 
-Next we will log out, and log in as a new operator that we created before. Once we are log in the first step is create a new VNF, therefore click on VNF Catalog tag and then on create button.
+Next we will log out, and log in as a new operator that we created before. Once we are log in the first step is create a new VNF, therefore click on VNF Catalog tag and then click on "Create" button.
 
 ####VNF creation
 
@@ -56,13 +56,13 @@ In this section select the hardware features.
 
 ![alt text](http://oocran.dynu.com/assets/get_started/vnf_hardware-9a86b426ef88067469aa7bb3f4fe655161d5f73b110ce65204ed99bf58be2f8d.png)
 
-Finally indicate the command the OOCRAN need to execture in order to launch the NF. As you can see some parameter are indicated with "{{}}". This parameters will be configured by OOCRAN or by the operator once the VNF will be launched.
+Finally indicate the command the OOCRAN need to execture in order to launch the NF. As you can see some parameter are indicated with "{{}}". This parameters will be configured by OOCRAN or by the operator (configuration file) once the VNF will be launched.
 
 ![alt text](http://oocran.dynu.com/assets/get_started/vnf_software-f4be4ea6c9c5142503367c607149381714b317e5430b5531c6d5ebd7f1b24598.png)
 
 ###Create BBU Pool
 
-Next step is to create a BBU pool that give service to the scenario create before. First let move to BBU tag. There you will see the scenario that we created before.
+Next step is to create a BBU pool that give service to the scenario create before. First let's move to BBU tag. There you will see the scenario that we created before.
 
 ![alt text](http://oocran.dynu.com/assets/get_started/scenarios_list-b286a9df78176964a0fa62c8c9a6cbebe1a8a146fef60086960234eab9ef2ada.png)
 
@@ -70,7 +70,7 @@ Then click on the scenario name in order to see the BBU pool allocated.
 
 ![alt text](http://oocran.dynu.com/assets/get_started/scenario_bbus-e3e59a63705fa8b734dbd8a0e2e8ba9f7315093d12cbc7a96e7589999486701d.png)
 
-Click on create BBU pool and indicate a name for this pool and select the configuration file (you will have and example on the project root/examples/bbus/36000.yaml).
+Click on create BBU pool and indicate a name for this pool and select the configuration file (you will have and example on the project root/examples/bbus/36000000.yaml).
 
 ![alt text](http://oocran.dynu.com/assets/get_started/bbu_pool-2f710d5ce402cfd267b0d955cdc52d701be874ede83fa329686bc284c52e810c.png)
 
@@ -85,3 +85,5 @@ Once the process is over you can see the price increase in time but we are more 
 ![alt text](http://oocran.dynu.com/assets/get_started/bbupool_launch-9aa209c865531d3a9103af36a88d373d707796581dc16ed1a987385a0539787a.png)
 
 ![alt text](http://oocran.dynu.com/assets/get_started/bbupool_frec-972aabbd60518a9310c511a69a0f689fdf9f874f19d1cb1fe23fa652061ed9c6.png)
+
+This configuration creates two BBU on different radio bands (1.5MHz and 3MHz). Now you can create your own scenarios and BBU configuration files and test the radio frequency bands assignation.
