@@ -1,14 +1,14 @@
-###About
+### About
 The most common VNF infrastructures use OpenStack as a VIM. In this tutorial we will explain our infrastructure and how to reproduce it. In order to make this process easier we strongly recommend using OPNFV. [OPNFV](https://www.opnfv.org/) is an open source platform that facilitates the installation of the OpenStack and SDN controllers and includes interesting plugins to improve the performance and monitor the infrastructure.
 
 For the installation we are using [OPNFV colorado](https://www.opnfv.org/software/downloads) version 2.0.
 
-###Requeriments
+### Requeriments
 
 + At least one NIC, we recommend to use two.
 + All nodes must activate PXE booting as the first option.  
  
-###Hardware
+### Hardware
 | Name      | Num CPUs | RAM  | Storage | Interfaces |
 | --------- |:--------:| :---:| :------:| :---------:|
 | Front-End | 4        | 8GB  | 220 GB  | 2          |
@@ -16,14 +16,14 @@ For the installation we are using [OPNFV colorado](https://www.opnfv.org/softwar
 | Compute 1 | 48       | 32GB | 1 TB    | 2          |
 | Compute 2 | 48       | 32GB | 1 TB    | 2          |
 
-###Roles
+### Roles
 | Name      | Roles                                 |
 | --------- |:-------------------------------------:|
 | Front-End | Router, OOCRAN, Apache Server         |
 | Controller| OpenStack Controller, ONOS, Telemetry |
 | Computes  | OpenStack Compute, CEPH OSD Node      |
  
-###Network
+### Network
 The elements of the infrastructure and the connections between them are described in the next figure:
 
 ![alt text](http://oocran.dynu.com/assets/opnfv/network-538c4d12f352e59b5c9c962d735c3b06857049224f20c81017224b1d9997ab8a.png)
@@ -51,12 +51,12 @@ The IPs and ranges are described with more detail in the following table:
 | 192.168.10.20-50  | Nodes IPs                | OPNFV              |
 | 192.168.10.60-254 | VM floating IPs          | OPNFV              |
 
-###Jumper Installation
+### Jumper Installation
 The Jumper is a node where we will install OPNFV. Download the iso image from the [OPNFV webpage](https://www.opnfv.org/software/downloads) and install it. The requeriments are:
 + At least one NIC.
 + At least 50 GB free space in the hard disk drive.
 
-####Jumper Configuration
+#### Jumper Configuration
 Once the infrastructure is mounted, we will install fuel. On the main view select the first option.  
 
 ![alt text](http://oocran.dynu.com/assets/opnfv/iso/main-845d3ae6fe3292c672edd8fc90175d0efd7b26f75bce51062a939156ad5ba4e4.png)
@@ -91,7 +91,7 @@ Finally, save and start the installation.
 
 This process will take a lot of time depending on your Ethernet speed. Once the installation is complete a success message will be display.
 
-####Configure and install Plugins
+#### Configure and install Plugins
 First, connect with the fuel node. (password: r00tme)
 ~~~
 ssh root@192.168.10.11
@@ -112,7 +112,7 @@ fuel plugins --install tacker-0.2-0.2.0-1.noarch.rpm
 fuel plugins --install bgpvpn-0.9-0.9.0-1.noarch.rpm
 ~~~
 
-###Provision and Deploy Environment
+### Provision and Deploy Environment
 First access the Fuel GUI (https://192.168.10.11:8443 in this example) with the user name and password "admin".
 
 #### Create Environment
@@ -136,7 +136,7 @@ Then select the extra services.
 
 Finally, click Next and Finish!
 
-####Configure Environment 
+#### Configure Environment 
 
 Once the previous subsections are completed, you can click in the new environment (VIM) and configure it.
 
@@ -172,5 +172,5 @@ Finally, you can activate extra plugins:
 
 The installation will take around 30 minutes depending on your connection.
 
-###Openstack
+### Openstack
 
