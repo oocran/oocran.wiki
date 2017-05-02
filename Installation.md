@@ -2,7 +2,7 @@ OOCRAN is developed in Python using the Django framework, therefore it can be in
 
 Moreover, we provide a DockerFile in order to launch OOCRAN into a Docker container.
 
-##OOCRAN into Docker Container
+## OOCRAN into Docker Container
 This repository has a DockerFile that can be used to create a container that builds and starts OOCRAN. You will need Linux with a working Docker installation to use it.
 
 To build the container:
@@ -17,13 +17,13 @@ docker run -d -p 8000:8000 --name oocran oocran/oocran
 ~~~
 Once the container is running you can interact with OOCRAN, please see the subsection Interact with OOCRAN.
 
-##Download
+## Download
 Download the source code from github:
 ~~~
 git clone https://github.com/oocran/oocran.git
 ~~~
 
-##Dependencies
+## Dependencies
 In both cases the following dependencies are required:
 * `RabbitMQ` for the queue management.
 * `MySQL` as a database for storage (other databases are compatible, too).
@@ -34,10 +34,10 @@ cd oocran
 ./dependencies.sh
 ~~~
 
-##Technical Requirements
+## Technical Requirements
 In order to execute OOCRAN it is necessary at least one Virtualized Infrastructure Manager (VIM). OOCRAN provides APIs for the interaction with OpenStack (>= release Mitaka). The installation of OpenStack can be done following the [OpenStack manual](https://docs.openstack.org/mitaka/install-guide-ubuntu/index.html) or using [OPNFV](https://www.opnfv.org/software/downloads).  
 
-##Installation
+## Installation
 Once dependencies are correctly installed you can proceed to install OOCRAN. If you are interested in installing it on a virtualenv please follow these steps, otherwise skip the first instructions:
 ~~~
 virtualenv oocran
@@ -48,13 +48,13 @@ Download the OOCRAN source code into the virtualenv or your path of choice and e
 chmod +x setup
 ./setup
 ~~~
-##Launch
+## Launch
 Then you can launch OOCRAN by executing:
 ~~~
 ./launch
 ~~~
 
-##Interact with OOCRAN
+## Interact with OOCRAN
 On your browser of choice introduce the following url [http://localhost:8000](http://localhost:8000)
  the default credentials are:
 ~~~
