@@ -172,5 +172,3 @@ Finally, you can activate extra plugins:
 
 The installation will take around 30 minutes depending on your connection.
 
-### Openstack
-
