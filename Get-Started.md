@@ -1,4 +1,4 @@
-##About
+## About
 In this quick tutorial we will show you how to get started with the OOCRAN project and explain how to:
 + Associate a VIM
 + Create a new Operator
@@ -9,14 +9,14 @@ In this quick tutorial we will show you how to get started with the OOCRAN proje
 
 **Note**: the necessary files in order to follow along this tutorial are located on the project's root folder. (OOCRAN/examples)
 
-##Steps
+## Steps
 First of all, you need to have OOCRAN installed. If you have not installed it yet please check this [tutorial](https://github.com/oocran/oocran/wiki/Installation).
 
 Once OOCRAN is installed go to your browser of choice and navigate to the following url http://localhost:8000.
 
 ![alt text](http://oocran.dynu.com/assets/get_started/login-a93cf6699e7595b2ea418bd0b3a8264ae9de94f601f21e2e1980eb7d9de754a3.png)
 
-####Associate a VIM
+### Associate a VIM
 
 First, we need to indicate at least one VIM. You can do it on the VIM tag and click on "Create VIM". Fill out the information and credentials fields.
 
@@ -26,13 +26,13 @@ First, we need to indicate at least one VIM. You can do it on the VIM tag and cl
 
 ![alt text](http://oocran.dynu.com/assets/get_started/vim_index-6e28008090e9be1d3a1d691114a86a0fa352b6cf3e4c4bff6528feadb3696ca2.png)
 
-####Create Operator
+### Create Operator
 
 The next step is to create a new operator. You can do it on the operator tag.
 
 ![alt text](http://oocran.dynu.com/assets/get_started/create_operator-ea628fd18c85970c4e30ee14de863e431e8681ab8037bdb6279d5c23f9eae217.png)
 
-####Scenario definition
+### Scenario definition
 
 An Operator can create NVFIs that provide wireless service into an specific scenario. These scenarios are provided by the Infrastructure Provider (RRH allocation area). Therefore, the next step is to provide an scenario for the operators. You can do it on the scenarios tag. In the project (OOCRAN/examples/scenarios/eetac.yaml) you will find an example.
 
@@ -46,7 +46,7 @@ Once the scenario is already created you can click on it to check the RRH alloca
 
 Next, we will log out and log in as the new operator that we created before. Once we are logged in the next step is to create a new VNF, therefore click on the VNF Catalog tag and then click on the "Create" button.
 
-####VNF creation
+### VNF creation
 
 The first fields correspond to the VNF information:
 
@@ -60,7 +60,7 @@ Finally, indicate the command that OOCRAN needs to execute in order to launch th
 
 ![alt text](http://oocran.dynu.com/assets/get_started/vnf_software-f4be4ea6c9c5142503367c607149381714b317e5430b5531c6d5ebd7f1b24598.png)
 
-###Create a BBU Pool
+### Create a BBU Pool
 
 The next step is to create a BBU pool that gives service to the previously created scenario. First, let's move to the BBU tag, where you will find the aforementioned scenario.
 
@@ -74,7 +74,7 @@ Click on create BBU pool, indicate a name for this pool and select the configura
 
 ![alt text](http://oocran.dynu.com/assets/get_started/bbu_pool-2f710d5ce402cfd267b0d955cdc52d701be874ede83fa329686bc284c52e810c.png)
 
-####Launch NVFI
+### Launch NVFI
 
 The BBU pool is created and multiple information will be displayed but it hasn't been launched yet. So click on Launch.
 
