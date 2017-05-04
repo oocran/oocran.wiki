@@ -59,23 +59,23 @@ The Jumper is a node where we will install OPNFV. Download the iso image from th
 #### Jumper Configuration
 Once the infrastructure is mounted, we will install fuel. On the main view select the first option.  
 
-![alt text](http://oocran.dynu.com/assets/opnfv/iso/main-845d3ae6fe3292c672edd8fc90175d0efd7b26f75bce51062a939156ad5ba4e4.png)
+![alt text](https://lh6.googleusercontent.com/Q0jMxprsNX5Zvn31326l2RTM6OxkUuOwI9oAdCp0PjxZyfp79kzbc0M2qefAgGLmiqq9ZJffCbnOEQA=w1366-h644)
 
-![alt text](http://oocran.dynu.com/assets/opnfv/iso/principal-12495a335d2fef75c89fb9ce088db95c9c1a8583a3897d51d3ee4e6ec6cfe4a1.png)
+![alt text](https://lh3.googleusercontent.com/RenrsQTQ9pnGFgd0KM5bw2S1Oa4vqRktRsQHHAJ4sEMGx8vcVgLxZXOlx91efpfaWWeDU7Els_qocXk=w1366-h644)
 
 Then change the password of the Fuel GUI.
 
-![alt text](http://oocran.dynu.com/assets/opnfv/iso/fuel_user-e03b52fffd97cceca9c94fa0f480f597fe04c20fb58f3012bfa0c154b8b86e59.png)
+![alt text](https://lh5.googleusercontent.com/XWxYtpsy_oFCgWrl2GsTiLxqTOEpZexkPnW4DlTI955euClHRSBxLDVrn7KN-6Xu6VmUIyQfuvmmhYw=w1366-h644)
 
 In the network tag we will configure the interfaces (PXE, Public). Note: the default gateway for the PXE interface must be black.
 
-![alt text](http://oocran.dynu.com/assets/opnfv/iso/eth0-6eada81077ecec8a99fbf234562fa6b9b7e6285357ebf4b2111d543febb9c9fa.png) 
+![alt text](https://lh5.googleusercontent.com/fvcw68n9xyUmhvL8cWgDlO4VocybOBgX8BsBMvQJ2KR2m7oFmYh_rLuHL6N4lUIQOaZcteAxMTutc1o=w1366-h644) 
 
-![alt text](http://oocran.dynu.com/assets/opnfv/iso/eth1-1ddf8c526ac40512f4e9ce6ce09515cedf580792085ff01d87c248821075d71b.png)
+![alt text](https://lh4.googleusercontent.com/zUXPiGt43yXZd0nqIeM0wlDNnsGtiAvNrRSd3jomU10g2pm5sZbySl6uy731mQfiy2oA_YAfo_Hi9rY=w1366-h644)
 
 In the security tag we will allow SSH access to all networks.
 
-![alt text](http://oocran.dynu.com/assets/opnfv/iso/ssh-109bbc6c6b76cb13d37e7ce1ff5dcc58c694216ea13cfb464877c275cc667b06.png)
+![alt text](https://lh3.googleusercontent.com/nMfB8215XbjlvxMbOL8x51HN7jk-jQAZfGkzYx_OWn9xdzI0pJXh9q4_y15c7L0gy_298mqLf0Tr1k0=w1366-h644)
 
 In the PXE tag we must select the interface where the PXE will work, in this example eth1.
 
