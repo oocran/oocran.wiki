@@ -14,17 +14,17 @@ First of all, you need to have OOCRAN installed. If you have not installed it ye
 
 Once OOCRAN is installed go to your browser of choice and navigate to the following url http://localhost:8000.
 
-![alt text](http://oocran.dynu.com/assets/get_started/login-a93cf6699e7595b2ea418bd0b3a8264ae9de94f601f21e2e1980eb7d9de754a3.png)
+![alt text](https://drive.google.com/file/d/0Bzrg-P24hc06bnNqcExMNUxsazQ/view?usp=sharing)
 
 ### Associate a VIM
 
 First, we need to indicate at least one VIM. You can do it on the VIM tag and click on "Create VIM". Fill out the information and credentials fields.
 
-![alt text](http://oocran.dynu.com/assets/get_started/vim_info-f1811ba121bcfd25daaae49b48efa1b42c171312fcc287588bca61a06bfbc635.png)
+![alt text](https://drive.google.com/file/d/0Bzrg-P24hc06dFZteG02QlpLOFE/view?usp=sharing)
 
-![alt text](http://oocran.dynu.com/assets/get_started/vim_crede-5506c177aecba9685856cf4d176b48c080356f352351f0cb6959c94ba845c87e.png)
+![alt text](https://drive.google.com/file/d/0Bzrg-P24hc06WEFhaF8wb3hpZHM/view?usp=sharing)
 
-![alt text](http://oocran.dynu.com/assets/get_started/vim_index-6e28008090e9be1d3a1d691114a86a0fa352b6cf3e4c4bff6528feadb3696ca2.png)
+![alt text](https://drive.google.com/file/d/0Bzrg-P24hc06dUl4azAwZ1FjVDQ/view?usp=sharing)
 
 ### Create Operator
 
