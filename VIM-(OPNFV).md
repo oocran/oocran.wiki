@@ -79,15 +79,15 @@ In the security tag we will allow SSH access to all networks.
 
 In the PXE tag we must select the interface where the PXE will work, in this example eth1.
 
-![alt text](http://oocran.dynu.com/assets/opnfv/iso/pxe-12a379d69057d59b3e6020abfde04124bbbf0c3cee0d4fc83ccaa80979d08a97.png)
+![alt text](https://lh4.googleusercontent.com/gyY_RW6c0qcikGiliP_3maFffDdDSGM8ZqMEeL884SySmSqCIETpLHSYcC0DAnXwa_yvlDcv0XYznWA=w1366-h644)
 
 Then change the root password.
 
-![alt text](http://oocran.dynu.com/assets/opnfv/iso/pass-05006589e4afed65cc4b575b4940e74b74da7d67dd6ff2b8993256233576211a.png)
+![alt text](https://lh4.googleusercontent.com/pyA1oqIVF-AvkB3GFCYHB68H4rGsTBEhlZTXz8nkaYGTqcb5t5Excxrno3SidXv3cZL26a4qcorN1sM=w1366-h644)
 
 Finally, save and start the installation.
 
-![alt text](http://oocran.dynu.com/assets/opnfv/iso/finish-cbd8832ac6af4fd9c93aa24c9dabede65290bcd29dd6f8417ae73911f9497307.png)
+![alt text](https://lh3.googleusercontent.com/725cTIwDTdlnVeTrvZ49ktmjmckutrnxhrIa32cpAYO43GIpl0ogu3iStUDcMhhdCAZaymyPSveZTWo=w1366-h644)
 
 This process will take a lot of time depending on your Ethernet speed. Once the installation is complete a success message will be display.
 
@@ -117,13 +117,13 @@ First access the Fuel GUI (https://192.168.10.11:8443 in this example) with the 
 
 #### Create Environment
 Select new Environment in the main page.
-![main](http://oocran.dynu.com/assets/opnfv/create_env/enviornament-39f4a7ac34361a3e4020d8ed9e9b31dfb79f3ce2b524bf46786a3b31b094a15c.png)
+![main](https://lh6.googleusercontent.com/dcrojYkKEKvsxpRvTAW3BGRfF-pJ8exntv5LGpi2oAHQ3kNZjqW-L8UpjiiFrfznCEBJh3mzUu8zlBg=w1366-h644)
 
 Choose a name for the environment.
-![name](http://oocran.dynu.com/assets/opnfv/create_env/name-4bcfb5954f82e4917a55ab383c162c886ddde17239546b5dab3a0f0ac901569f.png)
+![name](https://lh5.googleusercontent.com/GCaNf8F0L65f76TYr-I_FUgmGqHXkfFi24hDjmaGXlNik2qfUytHZsnm-84chN4ZFR42LIncwqsqNvY=w1366-h644)
 
 In hypervisor we select QEMU-KVM.
-![compute](http://oocran.dynu.com/assets/opnfv/create_env/hypervisor-df01fd9cfb39b362f27e10c5f47a106acbc48560b96906daaac0cf3d28d31392.png)
+![compute](https://lh5.googleusercontent.com/a50U1nTZQv9xSYZZdbGZBptue8c0Vbw5S6GygxtJH8Ow_v-OSre1zww_YvAafyeFjIjJy1EQJeQvApo=w1366-h644)
 
 OpenStack can work with multiple SDN Controllers. We will install ONOS as the SDN Controller using VLAN segmentation. We choose VLAN segmentation because with this option selected we can install Ironic as well.
 ![network](http://oocran.dynu.com/assets/opnfv/create_env/net-a6bff64f46843e1a162ad01170232b4f487b63c6a02d2966a3ec5d8f69ec84f2.png)
