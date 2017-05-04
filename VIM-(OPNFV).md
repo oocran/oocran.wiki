@@ -26,7 +26,7 @@ For the installation we are using [OPNFV colorado](https://www.opnfv.org/softwar
 ### Network
 The elements of the infrastructure and the connections between them are described in the next figure:
 
-![alt text](http://oocran.dynu.com/assets/opnfv/network-538c4d12f352e59b5c9c962d735c3b06857049224f20c81017224b1d9997ab8a.png)
+![alt text](https://lh6.googleusercontent.com/ZJtfpcPTlWrQdpxkZyu4PrMmiXd4v-GxMnxwhiQT_nQEM0clt4tX0PZ9m0BmzhiYws9ioLtoGqa3pJo=w1366-h644)
 
 The networks of this infrastructure are described on the following table:
 
