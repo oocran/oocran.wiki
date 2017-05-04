@@ -129,10 +129,10 @@ OpenStack can work with multiple SDN Controllers. We will install ONOS as the SD
 ![network](http://oocran.dynu.com/assets/opnfv/create_env/net-a6bff64f46843e1a162ad01170232b4f487b63c6a02d2966a3ec5d8f69ec84f2.png)
 
 On the storage back-end select Ceph like in the image below. 
-![storage](http://oocran.dynu.com/assets/opnfv/create_env/storage-5b9dcac40b6edbf0f29e45676c73d82c83cfc21bfe9e39ede1529a79edc2de41.png)
+![storage](https://lh6.googleusercontent.com/DHWSh1p0VqQDSK6tZuOCKUVY0ijtOfcRJ-2RyGDDZFrB6wbfnbv3GMOPidc-jg2IlmYafs9a2AfFbHQ=w1366-h644)
 
 Then select the extra services.
-![extra services](http://oocran.dynu.com/assets/opnfv/create_env/aditional-7d9485a4ba7e0e11a7f5272c3bcb39c2e260f105725d289d251938669319e5b3.png)
+![extra services](hhttps://lh6.googleusercontent.com/YmOs2Jg-ch2MpPEs6CM7SsrGUzy9NyoGxOQMTJGB62DnxB7-chxNfcdq0srgRp1yCPlLmrRZYPaNNOE=w1366-h644)
 
 Finally, click Next and Finish!
 
@@ -142,9 +142,9 @@ Once the previous subsections are completed, you can click in the new environmen
 
 Let's start to configure the networks that we described in the network subsection.
 
-![extra services](http://oocran.dynu.com/assets/opnfv/config_env/public-822865202138ff48ef9c8e8a285f5601513681feb79bb1092db42c81a8e4be34.png)
+![extra services](https://lh6.googleusercontent.com/IU5bg4c_cVfkT_1kKwB9tLUNjEE4AGR20RgC7FHhPkK6QHsfpDmFCcwP4q911eQ86fEBCN7zbd_NTew=w1366-h644)
 
-![extra services](http://oocran.dynu.com/assets/opnfv/config_env/sto-mngmt-5745389d874a05af56f3757a96c38c033a39fc1fc1b48bd820cc3535c517bab7.png)
+![extra services](https://lh3.googleusercontent.com/7oB2dqdX8BlBAMPKHynQzgl23JBBQD3NYGBcAQ3C8MnbMbwCpauXj4UychRi7Sqkl5ma3AUyycZE8s4=w1366-h644)
 
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/netron3-3ab05cca32985e3ddb1c3ba1515616f5aa6320d832493700a623d29c07e43e2d.png)
 
@@ -158,17 +158,17 @@ On the other subsection we must activate some extra features, being careful with
 
 We are not providing Ethernet to the nodes, therefore they can not download the necessary dependencies. Fuel allows to create a local repository and make the nodes download the dependencies from this repository. It will be necessary to make some changes on the repository list.
 
-![extra services](http://oocran.dynu.com/assets/opnfv/config_env/setting-1-1e00451fbb4f8a4b622c23794735dac4279e39bd9977be763f931027e8a74ccd.png)
+![extra services](https://lh3.googleusercontent.com/FI_iw1HcmiSC59wpSObSH5RUnEotMNw26ATHMRv37KZ40DXupyLOg4LxZdTI_bd2JQzpnJzpdZDTbw4=w1366-h644)
 
 On the storage back-end change the CEPH replies.
 
-![extra services](http://oocran.dynu.com/assets/opnfv/config_env/setting-2-c1bae2cce844371fb67715d4d6e6fbf7a7abc3dd4614668de1845664eec51949.png)
+![extra services](https://lh5.googleusercontent.com/cxML2gaRWXLBXrMADmukIwoTC5Mn10lnvdyjtCij5jcNGk26oEydQJb0RXLmRvp9sABZHl25FFdRoYg=w1366-h644)
 
 Finally, you can activate extra plugins: 
 
-![extra services](http://oocran.dynu.com/assets/opnfv/config_env/setting-3-b206f159bb3c43ce45931f6355541127523495bdf87b5a73ab9f2e907374e72d.png)
+![extra services](https://lh5.googleusercontent.com/7D5VdGbY53emirMWGjBhGTxvnfpGM56j2kspB5VnjfYOqW0GEiQiBQyBjuFYv-kdzzardV7x6jAlyBE=w1366-h644)
 
-![extra services](http://oocran.dynu.com/assets/opnfv/config_env/setting-4-e5cca1798f037b991dd43bdee6f5013e3e65b15b8d464a0dc2db939ab57ace05.png)
+![extra services](https://lh6.googleusercontent.com/_JZOvh8DMwUgIRBRIzIJMfJB2wllnSlRiIEmCFPX-XlYfBXuszzdU-mknWzH4X2TtxMCXUFJ-zYbOUc=w1366-h644)
 
 The installation will take around 30 minutes depending on your connection.
 
