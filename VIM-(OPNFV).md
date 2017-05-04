@@ -132,7 +132,7 @@ On the storage back-end select Ceph like in the image below.
 ![storage](https://lh6.googleusercontent.com/DHWSh1p0VqQDSK6tZuOCKUVY0ijtOfcRJ-2RyGDDZFrB6wbfnbv3GMOPidc-jg2IlmYafs9a2AfFbHQ=w1366-h644)
 
 Then select the extra services.
-![extra services](hhttps://lh6.googleusercontent.com/YmOs2Jg-ch2MpPEs6CM7SsrGUzy9NyoGxOQMTJGB62DnxB7-chxNfcdq0srgRp1yCPlLmrRZYPaNNOE=w1366-h644)
+![extra services](https://lh6.googleusercontent.com/YmOs2Jg-ch2MpPEs6CM7SsrGUzy9NyoGxOQMTJGB62DnxB7-chxNfcdq0srgRp1yCPlLmrRZYPaNNOE=w1366-h644)
 
 Finally, click Next and Finish!
 
@@ -148,13 +148,13 @@ Let's start to configure the networks that we described in the network subsectio
 
 ![extra services](http://oocran.dynu.com/assets/opnfv/config_env/netron3-3ab05cca32985e3ddb1c3ba1515616f5aa6320d832493700a623d29c07e43e2d.png)
 
-![extra services](http://oocran.dynu.com/assets/opnfv/config_env/netron3-2-406fa73b857845c4ab14f3dfa0387378a2279778d6c42578a47d9aeafe1cfd58.png)
+![extra services](https://lh5.googleusercontent.com/u774fyQzHNuIPveEIcy9jgmS2Baj9xxSGNLkuNPbHYPEdQLCsnNcoylSq0lIDxDo2dXVadkunRu9xgc=w1366-h644)
 
 On the other subsection we must activate some extra features, being careful with the NTP server list (we are assigning a Fuel node). 
 
-![extra services](http://oocran.dynu.com/assets/opnfv/config_env/netron3-3-ad3dee93c244ebbfa8ec1f3fe2a8f49d3e60defe35c8f44b96036dd6fb28be30.png)
+![extra services](https://lh4.googleusercontent.com/M57kEMUtCpfpfXC5xVqDfgTz5cx1jDPk18IGmTpi44iWfy9x_1KrFW9fZKKm_boIKVBTFhBgBXyeIVE=w1366-h644)
 
-![extra services](http://oocran.dynu.com/assets/opnfv/config_env/netron3-4-6283a93f891300ba38f4dee46e8f44fbfb6e956e1dce8c3958ab5cedc5307095.png)
+![extra services](https://lh6.googleusercontent.com/214W8Cwcof3D7LTpckUfcX6gtZUqzmrFQqcVi6Qa36aH-LeLjEZpb3mKaX2pj7hNga_3KsvFphkd8FU=w1366-h644)
 
 We are not providing Ethernet to the nodes, therefore they can not download the necessary dependencies. Fuel allows to create a local repository and make the nodes download the dependencies from this repository. It will be necessary to make some changes on the repository list.
 
