@@ -35,7 +35,7 @@ rrh2:
 
 Finally click on "Add" button.
 
-You can check the created Scenario on the Scenarios subsection, click on the Scenario name in order to see the details of the RRH. In this particular case each RRH works in three different radio bands. The Operators will pay to use this RRH and according to the band, the BBU will use a bandwidth of 1.5,3,5MHz.
+You can check the created Scenario on the Scenarios subsection, click on the Scenario name in order to see the details of the RRH. In this particular case each RRH works in three different radio bands. The Operators will pay to use this RRH and according to the band, the BBU will use a bandwidth of 1.5, 3, 5MHz.
  
 ![add](https://lh6.googleusercontent.com/pP3zzRwC8m5V9eMnwKFGJBQ5YetDI-7Sinue22lYZchmQpUOyJmXwI-0bqh5GQjW6PZqOqzaSwAOlNE=w1366-h644)
 
