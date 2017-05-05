@@ -2,11 +2,7 @@
 
 * [Home](https://github.com/oocran/oocran/wiki)
 * [Installation](https://github.com/oocran/oocran/wiki/Installation)
-
-**Getting Started**
-
-* [OpenStack](https://github.com/oocran/oocran/wiki/OpenStack)
-* [Vagrant](https://github.com/oocran/oocran/wiki/Vagrant)
+* [Getting Started](https://github.com/oocran/oocran/wiki/Vagrant)
 
 **Create Catalog**
 
@@ -25,9 +21,13 @@
 
 **Configurations**
 
-* [Vims](https://github.com/oocran/oocran/wiki/Vims)
 * [Operators](https://github.com/oocran/oocran/wiki/Operators)
 * [Scenarios](https://github.com/oocran/oocran/wiki/Scenarios)
+
+**Register VIM**
+
+* [OpenStack](https://github.com/oocran/oocran/wiki/OpenStack)
+* [Vagrant](https://github.com/oocran/oocran/wiki/Vagrant)
 
 **Infrastructure**
 
