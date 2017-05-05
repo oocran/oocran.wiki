@@ -13,6 +13,7 @@ First of all click on "Add NF", the following window will be appear. In this sec
 ![info](https://lh6.googleusercontent.com/P47ZzSneY5ODqmPj2U3xnq0OnPzRhxTBGStSVyHBPuP467PCfCaKt3_OE7j4X_Jv3YauFWHVCFSRhFI=w1366-h644)
 
 On the next tab "Libraries" select and drag the necessary packages in order to run the correctly the NF.
+
 **Note**:If the NF works with several Libraries the installation order will be important so put the Libraries in order into the box.  
 ![libraries](https://lh3.googleusercontent.com/SR2YQqfXgTJ3PzmezF0I9YSOHWsbBDOjhFPyYoQ4gB1RqUDtmJnWkIRVJp36t29lcTZi8zcdZ9bL5_c=w1366-h644)
 
