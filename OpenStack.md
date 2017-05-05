@@ -15,6 +15,7 @@ In order to register one or multiples OpenStack instances log in OOCRAN as `admi
 ![list](https://lh5.googleusercontent.com/3Ly44R4Qzr00op3qMrMzzqseFTy4qx0TX3Jj46ViSsIGwPDD4KlCoSe1IjTfUen4N-VUNu901LYKwy4=w1366-h644)
 
 Then click on "Create VIM", on the pop-on windows configure the following fields:
+
 ![info](https://lh5.googleusercontent.com
 /NaaeYLetE02dRISo4xx48ECbkbyw0jsrmAERNZ0YfMw1GwNfcGzjFWldrXth80NtStnwgGefCh0aKKU=w1366-h644)
 ![credentials](https://lh5.googleusercontent.com/V2j0zq14wBBh-Fm2qMN4bkugMntWIMgYUeInd9LrruCPxfuRw2UUTMpjqX6Uhd3m9uejFKORb40_hXw=w1366-h644)
