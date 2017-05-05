@@ -5,25 +5,24 @@ The Network Functions (NF) emulates the behavior of an IT hardware device in sof
 ## Steps
 On the nav side bar under the Catalog section click on Network Functions. 
 ![navside](https://lh6.googleusercontent.com/BluflAIdbE6CcETF78sRRc5tv3629bBjC9g_rlTzaMdYXM5jLKObHI0-5orCIMW4x_26vMEphmeeyQ0=w1366-h644)
-On the next page you can check the available NFs and create new ones, take into a count that the Infrastructure Provider can make available public NFs. By the order hand the NFs created by the Operator will remain private.
-![list](https://lh3.googleusercontent.com/QfZO5Nr-XNKnS9CW5oU8O9wKPKNmxdoQ2w8hOOnuSU0TDkFctohb3_Cgg3mYZoKERi9QJiwLVsPhwwQ=w1366-h644)
+On the next page you can check the available NFs and create new ones, take into a count that the Infrastructure Provider can make available public NFs. By the order hand, NFs created by the Operator will remain private.
+![list](https://lh5.googleusercontent.com/YkxI12seTnPtjPKO3LzjoER0cquu7h0INYYvkXQhkCgyqzAmomEzg0BUAtvSSeu7tjPgUv66dM95scY=w1366-h644)
 
 ### Create new Network Function
-First of all click on "Add Library", the following window will be appear. In this section you must write the name and description if you want. 
-![info](https://lh6.googleusercontent.com/a0mOthhgDU1OI6xHarmEyXzH1mukjjJcYDcBbTIUkZwXuVgy4ci9U3sGrAiLp0oW4U7BvCg_qW0o8xM=w1366-h644)
+First of all click on "Add NF", the following window will be appear. In this section you must write the name and description if you want. 
+![info](https://lh6.googleusercontent.com/P47ZzSneY5ODqmPj2U3xnq0OnPzRhxTBGStSVyHBPuP467PCfCaKt3_OE7j4X_Jv3YauFWHVCFSRhFI=w1366-h644)
 
-At this point OOCRAN support two ways to install libraries:
-- Script: install dependencies from Ethernet, it can be usefull for install source code or OS packages.  
-- File: allows to upload a file and it's installation script.
+On the next tab "Libraries" select and drag the necessary packages in order to run the correctly the NF.
+**Note:**If the NF works with several Libraries the installation order will be important so put the Libraries in order into the box.  
+![libraries](https://lh3.googleusercontent.com/SR2YQqfXgTJ3PzmezF0I9YSOHWsbBDOjhFPyYoQ4gB1RqUDtmJnWkIRVJp36t29lcTZi8zcdZ9bL5_c=w1366-h644)
 
-On the below images you can see and example:
-![script](https://lh3.googleusercontent.com/v-tqKc5dYmFxn77qUfHUz1eRPnD84k-2KyPKkk9qUbYyxQhf1JR0DljabtCQ4VnD6ZzNmnKIkJkP9H4=w1366-h644)
-![file](https://lh3.googleusercontent.com/I44Mvtholm3vaENI0or3A0gDET9fXMbu1xvOV0Z5zcmzUo1nE3EeG_zHDFlwP3sojrAZZLqoXTjiuX0=w1366-h644)
- 
-Once you are fulfill all the fields click on "Add".
-![add](https://lh5.googleusercontent.com/hWcVBhgCF8LU4MLYAwhQPwDL2mCnIT0TNmxdaR5oTSyZRwcQXKETneFMXccBVvbPBM0cxaDCRzu7rQs=w1366-h644)
+On the last tab you can write and script for configure and run the Network Function correctly.
+![function](https://lh6.googleusercontent.com/C2VFkXQsmVdavzz_8tCPWWibXhhIkZsIkzKZy3263ctDLGjJ_0QTmq0RPz5eJ3f-IBBXuDVMMcbDKNo=w1366-h644)
 
-Now on the Libraries list you will see that a new library was added, in this case for this example we added the library as operator then the library is a private one. In order to check the details of this library click on the name.
+Once you are fulfill all the fields click on "Create NF".
+![add](https://lh3.googleusercontent.com/RSi0WMYnym2ORymW_bg4RQdSFVzLrtx2V9zKtQihSluGldzboul_IpBGn677Qrfx1fuEgq3T1NgCfYw=w1366-h644)
 
-![description](https://lh5.googleusercontent.com/sfGOOL4ixK_VefQa2T-0QhdDjtlkKb6hSkkTEhdXlYjMzY7Eo--sCP7bNYazqJKBmehdJM6dcW4xEy0=w1366-h644)
+Now on the NF list you will see that a new NF was added, in this case for this example we added the NF as operator then the NF is a private one. In order to check the details of this NF click on the name.
+
+![description](https://lh4.googleusercontent.com/4K3nnebZFKuqB2WFNOLiBXndCU2NruJ3BD_2a1zMaWLRbBspPBSiDiKYNoleuftZEs8_12wI6OA8iPI=w1366-h644)
 
