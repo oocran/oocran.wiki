@@ -10,7 +10,7 @@ Then click on "Create Operator", on the pop-on windows configure the following f
 - If this operator will deploy his Network services on a cloud select Heat as a VNFM.
 ![info](https://lh6.googleusercontent.com/95TY11OKqh8WpoBFbTmfVDWkihVlPpJQ05gA00U8dvyp7p7O0coqg8eUJaVYy76oDNDBBV5M_VsJaBc=w1366-h644)
 
-- But if the he is on deploy the Network Services on local environment select Vagrant and his hypervisor.
+- But if you want that this Operator deploy the Network Services on local environment select Vagrant and his hypervisor.
 ![info_vagrant](https://lh3.googleusercontent.com/eTx3Jal1LXeXyQO6hob5x7ou-_I3wfwztd3Mo1B_UkYhFsZL1EjG1__2o3AKiOMsvz5ptcsn7fIA8aI=w1366-h644)
 
 Finally click on "Add Operator" button.
