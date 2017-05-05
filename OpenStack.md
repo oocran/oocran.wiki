@@ -22,5 +22,4 @@ Then click on "Create VIM", on the pop-on windows configure the following fields
 Finally click on "Add" button.
 
 You can check the results and the available VIMs on the click on the VIM subsection:
-
 ![add](https://lh3.googleusercontent.com/pylcLlmQQMmhAtT1oIjIk1JonAJ5FjhgvsqVdlSVEP0fObaX1xlpo3hRy3ZmNOQpZOD6krvnm_icihQ=w1366-h644) 
