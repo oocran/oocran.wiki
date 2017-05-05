@@ -1,4 +1,5 @@
-## About 
+## About
+The VIMs resources and Radio spectrum resources will be share between multiples Operators that operate in a specific scenario or area. In this tutorial we will explain how two create a new Operator 
 
 ## Create new Operator
 In order create a new Operator log in OOCRAN as `admin`, password `oocran` and click the navside panel on Operators.
