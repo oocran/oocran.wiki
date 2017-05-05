@@ -6,7 +6,7 @@ The Network Functions (NF) emulates the behavior of an IT hardware device in sof
 On the nav side bar under the Catalog section click on Network Functions. 
 ![navside](https://lh6.googleusercontent.com/BluflAIdbE6CcETF78sRRc5tv3629bBjC9g_rlTzaMdYXM5jLKObHI0-5orCIMW4x_26vMEphmeeyQ0=w1366-h644)
 On the next page you can check the available NFs and create new ones, take into a count that the Infrastructure Provider can make available public NFs. By the order hand, NFs created by the Operator will remain private.
-![list](https://lh5.googleusercontent.com/YkxI12seTnPtjPKO3LzjoER0cquu7h0INYYvkXQhkCgyqzAmomEzg0BUAtvSSeu7tjPgUv66dM95scY=w1366-h644)
+![list](https://lh5.googleusercontent.com/c5oa4aO8PnuAZ9T9yDsDnx5dKP0JWCe_M_b3QHaduImlHUlDc6nNtdzQZTD0qjDNCQUzz4d4Yf6vqWs=w1366-h644)
 
 ### Create new Network Function
 First of all click on "Add NF", the following window will be appear. In this section you must write the name and description if you want. 
