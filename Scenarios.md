@@ -4,7 +4,7 @@ The external hardware that the Infrastructure Provider offer is researchable fro
 ## Create new Scenario
 In order create a new Scenario log in OOCRAN as `admin`, password `oocran` and click the navside panel on Scenarios.
 
-![list](https://lh3.googleusercontent.com/63pqbQa2eTwJ_3Tu-alTt_B3m1lqV-jB-xV_lxls3f6lHmFtItGwS6jfS-nUWnRHATeGyeTPbCqEqj4=w1366-h644)
+![list](https://lh6.googleusercontent.com/H34xLhbEsyw7s9edmymNvlUa3vIu7qNrjitBVARmUykW6Fsc2NnEZkLTXDuhwNa8GJbvIQWuDHlqFOE=w1366-h644)
 
 Then click on "Create Scenario", on the pop-on windows configure the following fields:
 
