@@ -8,7 +8,7 @@ In order create a new Scenario log in OOCRAN as `admin`, password `oocran` and c
 
 Then click on "Create Scenario", on the pop-on windows configure the following fields:
 
-![info](https://lh6.googleusercontent.com/cCSn1CouZ_EgNzQ_nXkAZE9kI6nLEtZnyG9CBSkfeG0jUW7c7Hg8CVTuQ9ij3vl-x8U82ZLojL7muO4=w1366-h644)
+![info](https://lh6.googleusercontent.com/A4m3IkXoYserC-WwOtVV86AMRvYxFMoVQ4tgztc8XZvJxZkog-L1foIr-s9KZw-u7y4dyVq49yavlts=w1366-h644)
 
 According to the coordinates, OOCRAN will deploy the Network Services as close as possible in order to reduce the delay between the BBU and the RRH.
 The Scenario will be created according to the specification of a template, you can find the eetac.yaml template on the root of the project in `example/senarios/eetac.yaml`.
