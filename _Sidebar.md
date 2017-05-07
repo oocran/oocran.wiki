@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/oocran/oocran/wiki)
 * [Installation](https://github.com/oocran/oocran/wiki/Installation)
-* [Getting Started](https://github.com/oocran/oocran/wiki/Vagrant)
+* [Getting Started](https://github.com/oocran/oocran/wiki/Getting-Started)
 
 **Create Catalog**
 
