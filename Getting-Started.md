@@ -14,6 +14,7 @@ Even InP and Operators have different tutorials, InP also can create libraries, 
 
 ## Infrastructure Provider
 
+- Install [OOCRAN](https://github.com/oocran/oocran/wiki/Installation)
 - Add new [Scenario](https://github.com/oocran/oocran/wiki/Scenarios)
 - Add new [Operator](https://github.com/oocran/oocran/wiki/Operators)
 - Register new [Images](https://github.com/oocran/oocran/wiki/Images)
