@@ -13,10 +13,10 @@ We are provide a simple example for test this functionality. You can found the n
 - template.json: a grafana template that show the results of the collection.
 
 ### Steps
-Create a new Library that contain the ```monitor.py``` file, follow this [documentation](https://github.com/oocran/oocran/wiki/Libreries).
-Create a new Network Function that use this Library and configured for launch it at boot, follow this [documentation](https://github.com/oocran/oocran/wiki/Network-Function).
-Finally create a new VNF and installed the Network Function, follow this [documentation](https://github.com/oocran/oocran/wiki/Virtual-Network-Functions)
+- Create a new Library that contain the ```monitor.py``` file, follow this [documentation](https://github.com/oocran/oocran/wiki/Libreries).
+- Create a new Network Function that use this Library and configured for launch it at boot, follow this [documentation](https://github.com/oocran/oocran/wiki/Network-Function).
+- Create a new VNF and installed the Network Function, follow this [documentation](https://github.com/oocran/oocran/wiki/Virtual-Network-Functions)
+- Launch a new Network Service (NS) in this example we will use a UTRAN deployment, following this [documentation]()
+- Once the NS is running check the details of the Network Virtual Function.
 
-Now starts the grafana server using the following command: ```sudo service grafana-server start```.
-
-Then launch the VNF as a Network Service right now using UTRAN, next open your favorite browser and go to the grafana server url, normally [www.localhost:3000](www.localhost:3000). For the login use ```admin``` for username and passwordk.  
+Now starts the grafana server using the following command: ```sudo service grafana-server start```. Next open your favorite browser and go to the grafana server url, normally [www.localhost:3000](www.localhost:3000). For the login use ```admin``` for username and password.  
