@@ -3,7 +3,7 @@ OOCRAN is developed in Python using the Django framework, therefore it can be in
 Moreover, we provide a DockerFile in order to launch OOCRAN into a Docker container.
 
 ## OOCRAN into Docker Container
-This repository has a DockerFile that can be used to create a container that builds and starts OOCRAN. You will need Linux with a working Docker installation to use it.
+This repository has a DockerFile that can be used to create a container that builds and starts up OOCRAN. You will need Linux with a working Docker installation to use it.
 
 To build the container:
 ~~~
@@ -15,7 +15,7 @@ To start it:
 ~~~
 docker run -d -p 8000:8000 --name oocran oocran/oocran
 ~~~
-Once the container is running you can interact with OOCRAN, please see the subsection Interact with OOCRAN.
+Once the container is running you can interact with OOCRAN. Please refer to the subsection Interact with OOCRAN.
 
 ## Download
 Download the source code from github:
@@ -55,7 +55,7 @@ Then you can launch OOCRAN by executing:
 ~~~
 
 ## Interact with OOCRAN
-On your browser of choice introduce the following url [http://localhost:8000](http://localhost:8000)
+On your browser of choice introduce the following url [http://localhost:8000](http://localhost:8000) where
  the default credentials are:
 ~~~
 username: admin
