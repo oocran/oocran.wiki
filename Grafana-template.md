@@ -19,4 +19,4 @@ We are provide a simple example for test this functionality. You can found the n
 - Launch a new Network Service (NS) in this example we will use a UTRAN deployment, following this [documentation]()
 - Once the NS is running check the details of the Network Virtual Function.
 
-Now starts the grafana server using the following command: ```sudo service grafana-server start```. Next open your favorite browser and go to the grafana server url, normally [www.localhost:3000](www.localhost:3000). For the login use ```admin``` for username and password.  
+Now starts the grafana server using the following command: ```sudo service grafana-server start```. Next open your favorite browser and go to the grafana server url, normally [www.localhost:3000](http://www.localhost:3000). For the login use ```admin``` for username and password.  
