@@ -13,7 +13,7 @@
 
 **Create Network Services (NS)**
 
-* [BBU Pool](https://github.com/oocran/oocran/wiki/UTRAN)
+* [BBU Pool](https://github.com/oocran/oocran/wiki/BUU-Pool)
 
 **Monitoring**
 
