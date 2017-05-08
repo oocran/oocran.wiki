@@ -1,5 +1,5 @@
 ### About
-The most common VNF infrastructures use OpenStack as a VIM. In this tutorial we will explain our infrastructure and how to reproduce it. In order to make this process easier we strongly recommend using OPNFV. [OPNFV](https://www.opnfv.org/) is an open source platform that facilitates the installation of the OpenStack and SDN controllers and includes interesting plugins to improve the performance and monitor the infrastructure.
+Commonly, VNF infrastructures use OpenStack as a VIM. In this tutorial we will explain our infrastructure and how to reproduce it. In order to ease this process we strongly recommend using OPNFV. [OPNFV](https://www.opnfv.org/) is an open source platform that facilitates the installation of the OpenStack and SDN controllers and includes interesting plugins to improve the performance and monitor the infrastructure.
 
 For the installation we are using [OPNFV colorado](https://www.opnfv.org/software/downloads) version 2.0.
 
@@ -28,7 +28,7 @@ The elements of the infrastructure and the connections between them are describe
 
 ![alt text](https://lh6.googleusercontent.com/ZJtfpcPTlWrQdpxkZyu4PrMmiXd4v-GxMnxwhiQT_nQEM0clt4tX0PZ9m0BmzhiYws9ioLtoGqa3pJo=w1366-h644)
 
-The networks of this infrastructure are described on the following table:
+The networks of this infrastructure are described in the following table:
 
 | Name       | CIRD             | VLAN      |
 | -----------|:----------------:| :--------:|
@@ -57,7 +57,7 @@ The Jumper is a node where we will install OPNFV. Download the iso image from th
 + At least 50 GB free space in the hard disk drive.
 
 #### Jumper Configuration
-Once the infrastructure is mounted, we will install fuel. On the main view select the first option.  
+Once the infrastructure is mounted, we will install Fuel. On the main view select the first option.  
 
 ![alt text](https://lh6.googleusercontent.com/Q0jMxprsNX5Zvn31326l2RTM6OxkUuOwI9oAdCp0PjxZyfp79kzbc0M2qefAgGLmiqq9ZJffCbnOEQA=w1366-h644)
 
@@ -89,10 +89,10 @@ Finally, save and start the installation.
 
 ![alt text](https://lh3.googleusercontent.com/725cTIwDTdlnVeTrvZ49ktmjmckutrnxhrIa32cpAYO43GIpl0ogu3iStUDcMhhdCAZaymyPSveZTWo=w1366-h644)
 
-This process will take a lot of time depending on your Ethernet speed. Once the installation is complete a success message will be display.
+This process will take a lot of time depending on your Ethernet speed. Once the installation is complete a success message will be displayed.
 
 #### Configure and install Plugins
-First, connect with the fuel node. (password: r00tme)
+First, connect with the Fuel node. (password: r00tme)
 ~~~
 ssh root@192.168.10.11
 ~~~
@@ -100,7 +100,7 @@ Then, create a local repository where the nodes will download the dependencies. 
 ~~~
 fuel-bootstrap build --activate
 ~~~
-Finally, let's install some extra plugins for Fuel, you can download it from this [repository](https://www.fuel-infra.org/plugins/catalog.html).
+Finally, let's install some extra plugins for Fuel, you can download them from this [repository](https://www.fuel-infra.org/plugins/catalog.html).
 ~~~
 cd /opt/opnfv/
 fuel plugins --install fuel-plugin-kvm-0.9-0.9.0-1.noarch.rpm
@@ -113,7 +113,7 @@ fuel plugins --install bgpvpn-0.9-0.9.0-1.noarch.rpm
 ~~~
 
 ### Provision and Deploy Environment
-First access the Fuel GUI (https://192.168.10.11:8443 in this example) with the user name and password "admin".
+First, access the Fuel GUI (https://192.168.10.11:8443 in this example) with the username and password "admin".
 
 #### Create Environment
 Select new Environment in the main page.
@@ -122,16 +122,16 @@ Select new Environment in the main page.
 Choose a name for the environment.
 ![name](https://lh5.googleusercontent.com/GCaNf8F0L65f76TYr-I_FUgmGqHXkfFi24hDjmaGXlNik2qfUytHZsnm-84chN4ZFR42LIncwqsqNvY=w1366-h644)
 
-In hypervisor we select QEMU-KVM.
+In Hypervisor we select QEMU-KVM.
 ![compute](https://lh5.googleusercontent.com/a50U1nTZQv9xSYZZdbGZBptue8c0Vbw5S6GygxtJH8Ow_v-OSre1zww_YvAafyeFjIjJy1EQJeQvApo=w1366-h644)
 
 OpenStack can work with multiple SDN Controllers. We will install ONOS as the SDN Controller using VLAN segmentation. We choose VLAN segmentation because with this option selected we can install Ironic as well.
 ![network](http://oocran.dynu.com/assets/opnfv/create_env/net-a6bff64f46843e1a162ad01170232b4f487b63c6a02d2966a3ec5d8f69ec84f2.png)
 
-On the storage back-end select Ceph like in the image below. 
+On the storage back-end, select Ceph like in the image below. 
 ![storage](https://lh6.googleusercontent.com/DHWSh1p0VqQDSK6tZuOCKUVY0ijtOfcRJ-2RyGDDZFrB6wbfnbv3GMOPidc-jg2IlmYafs9a2AfFbHQ=w1366-h644)
 
-Then select the extra services.
+Then, select the extra services.
 ![extra services](https://lh6.googleusercontent.com/YmOs2Jg-ch2MpPEs6CM7SsrGUzy9NyoGxOQMTJGB62DnxB7-chxNfcdq0srgRp1yCPlLmrRZYPaNNOE=w1366-h644)
 
 Finally, click Next and Finish!
@@ -150,13 +150,13 @@ Let's start to configure the networks that we described in the network subsectio
 
 ![extra services](https://lh5.googleusercontent.com/u774fyQzHNuIPveEIcy9jgmS2Baj9xxSGNLkuNPbHYPEdQLCsnNcoylSq0lIDxDo2dXVadkunRu9xgc=w1366-h644)
 
-On the other subsection we must activate some extra features, being careful with the NTP server list (we are assigning a Fuel node). 
+On the other subsection, we must activate some extra features, being careful with the NTP server list (we are assigning a Fuel node). 
 
 ![extra services](https://lh4.googleusercontent.com/M57kEMUtCpfpfXC5xVqDfgTz5cx1jDPk18IGmTpi44iWfy9x_1KrFW9fZKKm_boIKVBTFhBgBXyeIVE=w1366-h644)
 
 ![extra services](https://lh6.googleusercontent.com/214W8Cwcof3D7LTpckUfcX6gtZUqzmrFQqcVi6Qa36aH-LeLjEZpb3mKaX2pj7hNga_3KsvFphkd8FU=w1366-h644)
 
-We are not providing Ethernet to the nodes, therefore they can not download the necessary dependencies. Fuel allows to create a local repository and make the nodes download the dependencies from this repository. It will be necessary to make some changes on the repository list.
+We are not providing Ethernet connectivity to all nodes, therefore they can not download the necessary dependencies. Fuel allows to create a local repository from where the nodes can download the dependencies. Some changes in the repository list are needed.
 
 ![extra services](https://lh3.googleusercontent.com/FI_iw1HcmiSC59wpSObSH5RUnEotMNw26ATHMRv37KZ40DXupyLOg4LxZdTI_bd2JQzpnJzpdZDTbw4=w1366-h644)
 
@@ -170,5 +170,5 @@ Finally, you can activate extra plugins:
 
 ![extra services](https://lh6.googleusercontent.com/_JZOvh8DMwUgIRBRIzIJMfJB2wllnSlRiIEmCFPX-XlYfBXuszzdU-mknWzH4X2TtxMCXUFJ-zYbOUc=w1366-h644)
 
-The installation will take around 30 minutes depending on your connection.
+The installation will take around 30 minutes depending on your connection speed.
 
