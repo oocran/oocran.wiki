@@ -1,0 +1,15 @@
+## About
+In this quick tutorial we will show you how to get started and deploy a BBU pool that provides LTE service into specific scenarios. This tutorial assumes that the necessary VNFs are already created, if you are not familiar with the creation of VNF please check the [documentation](https://github.com/oocran/OOCRAN/wiki)
+
+**Note**: the necessary files in order to follow along this tutorial are located in the project's examples folder. (OOCRAN/examples)
+
+## Steps
+Log in the OOCRAN webpage and click on the "BBU" subsection, then select the scenario where the BBUs will provide the service. The next step is to create a new Network Service. Click on the "Add Pool", and choose the name and one of the template files that can be found in the examples folder.
+
+![add]()
+
+The final step is to launch the NS by clicking on "Launch". The creation process can take a long time depending on the libraries and if OOCRAN has created a snapshot before. Once the NS is running the price of the infrastructure will be increased and you can check the details of the NS and its BBU by clicking on the details button.
+
+![frequecencies]()
+
+![details]()  
