@@ -117,22 +117,22 @@ First, access the Fuel GUI (https://192.168.10.11:8443 in this example) with the
 
 #### Create Environment
 Select new Environment in the main page.
-![main](https://lh6.googleusercontent.com/dcrojYkKEKvsxpRvTAW3BGRfF-pJ8exntv5LGpi2oAHQ3kNZjqW-L8UpjiiFrfznCEBJh3mzUu8zlBg=w1366-h644)
+![create_env/enviornament](http://oocran.dynu.com/assets/opnfv/create_env/enviornament-39f4a7ac34361a3e4020d8ed9e9b31dfb79f3ce2b524bf46786a3b31b094a15c.png)
 
 Choose a name for the environment.
-![name](https://lh5.googleusercontent.com/GCaNf8F0L65f76TYr-I_FUgmGqHXkfFi24hDjmaGXlNik2qfUytHZsnm-84chN4ZFR42LIncwqsqNvY=w1366-h644)
+![create_env/name](http://oocran.dynu.com/assets/opnfv/create_env/name-4bcfb5954f82e4917a55ab383c162c886ddde17239546b5dab3a0f0ac901569f.png)
 
 In Hypervisor we select QEMU-KVM.
-![compute](https://lh5.googleusercontent.com/a50U1nTZQv9xSYZZdbGZBptue8c0Vbw5S6GygxtJH8Ow_v-OSre1zww_YvAafyeFjIjJy1EQJeQvApo=w1366-h644)
+![create_env/hypervisor](http://oocran.dynu.com/assets/opnfv/create_env/hypervisor-df01fd9cfb39b362f27e10c5f47a106acbc48560b96906daaac0cf3d28d31392.png)
 
 OpenStack can work with multiple SDN Controllers. We will install ONOS as the SDN Controller using VLAN segmentation. We choose VLAN segmentation because with this option selected we can install Ironic as well.
-![network](http://oocran.dynu.com/assets/opnfv/create_env/net-a6bff64f46843e1a162ad01170232b4f487b63c6a02d2966a3ec5d8f69ec84f2.png)
+![create_env/net](http://oocran.dynu.com/assets/opnfv/create_env/net-a6bff64f46843e1a162ad01170232b4f487b63c6a02d2966a3ec5d8f69ec84f2.png)
 
 On the storage back-end, select Ceph like in the image below. 
-![storage](https://lh6.googleusercontent.com/DHWSh1p0VqQDSK6tZuOCKUVY0ijtOfcRJ-2RyGDDZFrB6wbfnbv3GMOPidc-jg2IlmYafs9a2AfFbHQ=w1366-h644)
+![create_env/storage](http://oocran.dynu.com/assets/opnfv/create_env/storage-5b9dcac40b6edbf0f29e45676c73d82c83cfc21bfe9e39ede1529a79edc2de41.png)
 
 Then, select the extra services.
-![extra services](https://lh6.googleusercontent.com/YmOs2Jg-ch2MpPEs6CM7SsrGUzy9NyoGxOQMTJGB62DnxB7-chxNfcdq0srgRp1yCPlLmrRZYPaNNOE=w1366-h644)
+![create_env/aditionals](http://oocran.dynu.com/assets/opnfv/create_env/aditional-7d9485a4ba7e0e11a7f5272c3bcb39c2e260f105725d289d251938669319e5b3.png)
 
 Finally, click Next and Finish!
 
@@ -142,33 +142,33 @@ Once the previous subsections are completed, you can click in the new environmen
 
 Let's start to configure the networks that we described in the network subsection.
 
-![extra services](https://lh6.googleusercontent.com/IU5bg4c_cVfkT_1kKwB9tLUNjEE4AGR20RgC7FHhPkK6QHsfpDmFCcwP4q911eQ86fEBCN7zbd_NTew=w1366-h644)
+![/config_env/public](http://oocran.dynu.com/assets/opnfv/config_env/public-822865202138ff48ef9c8e8a285f5601513681feb79bb1092db42c81a8e4be34.png)
 
-![extra services](https://lh3.googleusercontent.com/7oB2dqdX8BlBAMPKHynQzgl23JBBQD3NYGBcAQ3C8MnbMbwCpauXj4UychRi7Sqkl5ma3AUyycZE8s4=w1366-h644)
+![config_env/sto_mngmt](http://oocran.dynu.com/assets/opnfv/config_env/sto-mngmt-5745389d874a05af56f3757a96c38c033a39fc1fc1b48bd820cc3535c517bab7.png)
 
-![extra services](http://oocran.dynu.com/assets/opnfv/config_env/netron3-3ab05cca32985e3ddb1c3ba1515616f5aa6320d832493700a623d29c07e43e2d.png)
+![config_env/netron3.png](http://oocran.dynu.com/assets/opnfv/config_env/netron3-3ab05cca32985e3ddb1c3ba1515616f5aa6320d832493700a623d29c07e43e2d.png)
 
-![extra services](https://lh5.googleusercontent.com/u774fyQzHNuIPveEIcy9jgmS2Baj9xxSGNLkuNPbHYPEdQLCsnNcoylSq0lIDxDo2dXVadkunRu9xgc=w1366-h644)
+![config_env/netron3-2](http://oocran.dynu.com/assets/opnfv/config_env/netron3-2-406fa73b857845c4ab14f3dfa0387378a2279778d6c42578a47d9aeafe1cfd58.png)
 
 On the other subsection, we must activate some extra features, being careful with the NTP server list (we are assigning a Fuel node). 
 
-![extra services](https://lh4.googleusercontent.com/M57kEMUtCpfpfXC5xVqDfgTz5cx1jDPk18IGmTpi44iWfy9x_1KrFW9fZKKm_boIKVBTFhBgBXyeIVE=w1366-h644)
+![config_env/netron3-3](http://oocran.dynu.com/assets/opnfv/config_env/netron3-3-ad3dee93c244ebbfa8ec1f3fe2a8f49d3e60defe35c8f44b96036dd6fb28be30.png)
 
-![extra services](https://lh6.googleusercontent.com/214W8Cwcof3D7LTpckUfcX6gtZUqzmrFQqcVi6Qa36aH-LeLjEZpb3mKaX2pj7hNga_3KsvFphkd8FU=w1366-h644)
+![config_env/netron3-4](http://oocran.dynu.com/assets/opnfv/config_env/netron3-4-6283a93f891300ba38f4dee46e8f44fbfb6e956e1dce8c3958ab5cedc5307095.png)
 
 We are not providing Ethernet connectivity to all nodes, therefore they can not download the necessary dependencies. Fuel allows to create a local repository from where the nodes can download the dependencies. Some changes in the repository list are needed.
 
-![extra services](https://lh3.googleusercontent.com/FI_iw1HcmiSC59wpSObSH5RUnEotMNw26ATHMRv37KZ40DXupyLOg4LxZdTI_bd2JQzpnJzpdZDTbw4=w1366-h644)
+![config_env/setting-1](http://oocran.dynu.com/assets/opnfv/config_env/setting-1-1e00451fbb4f8a4b622c23794735dac4279e39bd9977be763f931027e8a74ccd.png)
 
 On the storage back-end change the CEPH replies.
 
-![extra services](https://lh5.googleusercontent.com/cxML2gaRWXLBXrMADmukIwoTC5Mn10lnvdyjtCij5jcNGk26oEydQJb0RXLmRvp9sABZHl25FFdRoYg=w1366-h644)
+![config_env/setting-2](http://oocran.dynu.com/assets/opnfv/config_env/setting-2-c1bae2cce844371fb67715d4d6e6fbf7a7abc3dd4614668de1845664eec51949.png)
 
 Finally, you can activate extra plugins: 
 
-![extra services](https://lh5.googleusercontent.com/7D5VdGbY53emirMWGjBhGTxvnfpGM56j2kspB5VnjfYOqW0GEiQiBQyBjuFYv-kdzzardV7x6jAlyBE=w1366-h644)
+![config_env/setting-3](http://oocran.dynu.com/assets/opnfv/config_env/setting-3-b206f159bb3c43ce45931f6355541127523495bdf87b5a73ab9f2e907374e72d.png)
 
-![extra services](https://lh6.googleusercontent.com/_JZOvh8DMwUgIRBRIzIJMfJB2wllnSlRiIEmCFPX-XlYfBXuszzdU-mknWzH4X2TtxMCXUFJ-zYbOUc=w1366-h644)
+![config_env/setting-4](http://oocran.dynu.com/assets/opnfv/config_env/setting-4-e5cca1798f037b991dd43bdee6f5013e3e65b15b8d464a0dc2db939ab57ace05.png)
 
 The installation will take around 30 minutes depending on your connection speed.
 
