@@ -26,7 +26,7 @@ For the installation we are using [OPNFV colorado](https://www.opnfv.org/softwar
 ### Network
 The elements of the infrastructure and the connections between them are described in the next figure:
 
-![alt text](https://lh6.googleusercontent.com/ZJtfpcPTlWrQdpxkZyu4PrMmiXd4v-GxMnxwhiQT_nQEM0clt4tX0PZ9m0BmzhiYws9ioLtoGqa3pJo=w1366-h644)
+![network](http://oocran.dynu.com/assets/opnfv/network-538c4d12f352e59b5c9c962d735c3b06857049224f20c81017224b1d9997ab8a.png)
 
 The networks of this infrastructure are described in the following table:
 
@@ -59,35 +59,35 @@ The Jumper is a node where we will install OPNFV. Download the iso image from th
 #### Jumper Configuration
 Once the infrastructure is mounted, we will install Fuel. On the main view select the first option.  
 
-![alt text](https://lh6.googleusercontent.com/Q0jMxprsNX5Zvn31326l2RTM6OxkUuOwI9oAdCp0PjxZyfp79kzbc0M2qefAgGLmiqq9ZJffCbnOEQA=w1366-h644)
+![iso/main](http://oocran.dynu.com/assets/opnfv/iso/main-845d3ae6fe3292c672edd8fc90175d0efd7b26f75bce51062a939156ad5ba4e4.png)
 
-![alt text](https://lh3.googleusercontent.com/RenrsQTQ9pnGFgd0KM5bw2S1Oa4vqRktRsQHHAJ4sEMGx8vcVgLxZXOlx91efpfaWWeDU7Els_qocXk=w1366-h644)
+![iso/principal](http://oocran.dynu.com/assets/opnfv/iso/principal-12495a335d2fef75c89fb9ce088db95c9c1a8583a3897d51d3ee4e6ec6cfe4a1.png)
 
 Then change the password of the Fuel GUI.
 
-![alt text](https://lh5.googleusercontent.com/XWxYtpsy_oFCgWrl2GsTiLxqTOEpZexkPnW4DlTI955euClHRSBxLDVrn7KN-6Xu6VmUIyQfuvmmhYw=w1366-h644)
+![iso/fuel_user](http://oocran.dynu.com/assets/opnfv/iso/fuel_user-e03b52fffd97cceca9c94fa0f480f597fe04c20fb58f3012bfa0c154b8b86e59.png)
 
 In the network tag we will configure the interfaces (PXE, Public). Note: the default gateway for the PXE interface must be black.
 
-![alt text](https://lh5.googleusercontent.com/fvcw68n9xyUmhvL8cWgDlO4VocybOBgX8BsBMvQJ2KR2m7oFmYh_rLuHL6N4lUIQOaZcteAxMTutc1o=w1366-h644) 
+![iso/eth0](http://oocran.dynu.com/assets/opnfv/iso/eth0-6eada81077ecec8a99fbf234562fa6b9b7e6285357ebf4b2111d543febb9c9fa.png) 
 
-![alt text](https://lh4.googleusercontent.com/zUXPiGt43yXZd0nqIeM0wlDNnsGtiAvNrRSd3jomU10g2pm5sZbySl6uy731mQfiy2oA_YAfo_Hi9rY=w1366-h644)
+![iso/eth1](http://oocran.dynu.com/assets/opnfv/iso/eth1-1ddf8c526ac40512f4e9ce6ce09515cedf580792085ff01d87c248821075d71b.png)
 
 In the security tag we will allow SSH access to all networks.
 
-![alt text](https://lh3.googleusercontent.com/nMfB8215XbjlvxMbOL8x51HN7jk-jQAZfGkzYx_OWn9xdzI0pJXh9q4_y15c7L0gy_298mqLf0Tr1k0=w1366-h644)
+![iso/ssh](http://oocran.dynu.com/assets/opnfv/iso/ssh-109bbc6c6b76cb13d37e7ce1ff5dcc58c694216ea13cfb464877c275cc667b06.png)
 
 In the PXE tag we must select the interface where the PXE will work, in this example eth1.
 
-![alt text](https://lh4.googleusercontent.com/gyY_RW6c0qcikGiliP_3maFffDdDSGM8ZqMEeL884SySmSqCIETpLHSYcC0DAnXwa_yvlDcv0XYznWA=w1366-h644)
+![iso/pxe](http://oocran.dynu.com/assets/opnfv/iso/pxe-12a379d69057d59b3e6020abfde04124bbbf0c3cee0d4fc83ccaa80979d08a97.png)
 
 Then change the root password.
 
-![alt text](https://lh4.googleusercontent.com/pyA1oqIVF-AvkB3GFCYHB68H4rGsTBEhlZTXz8nkaYGTqcb5t5Excxrno3SidXv3cZL26a4qcorN1sM=w1366-h644)
+![iso/pass](http://oocran.dynu.com/assets/opnfv/iso/pass-05006589e4afed65cc4b575b4940e74b74da7d67dd6ff2b8993256233576211a.png)
 
 Finally, save and start the installation.
 
-![alt text](https://lh3.googleusercontent.com/725cTIwDTdlnVeTrvZ49ktmjmckutrnxhrIa32cpAYO43GIpl0ogu3iStUDcMhhdCAZaymyPSveZTWo=w1366-h644)
+![iso/finish](http://oocran.dynu.com/assets/opnfv/iso/finish-cbd8832ac6af4fd9c93aa24c9dabede65290bcd29dd6f8417ae73911f9497307.png)
 
 This process will take a lot of time depending on your Ethernet speed. Once the installation is complete a success message will be displayed.
 
