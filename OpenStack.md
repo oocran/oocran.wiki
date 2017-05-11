@@ -12,14 +12,14 @@ The features that OOCRAN can offer with OpenStack as a VIM are the following:
 ## Register an OpenStack infrastructure
 In order to register one or multiples OpenStack instances, log in OOCRAN as `admin`, password `oocran` and click on the nav side panel on VIMs.
 
-![list](https://lh5.googleusercontent.com/3Ly44R4Qzr00op3qMrMzzqseFTy4qx0TX3Jj46ViSsIGwPDD4KlCoSe1IjTfUen4N-VUNu901LYKwy4=w1366-h644)
+![vims/list](http://oocran.dynu.com/assets/vims/list-bb7c80e2a011c4707371ce0ecbd4fadea0cc3cb3d6aabba10983d4206654da35.png)
 
 Then, click on "Create VIM" and configure the following fields in the pop-up windows:
 
-![info](https://lh5.googleusercontent.com/NaaeYLetE02dRISo4xx48ECbkbyw0jsrmAERNZ0YfMw1GwNfcGzjFWldrXth80NtStnwgGefCh0aKKU=w1366-h644)
-![credentials](https://lh5.googleusercontent.com/V2j0zq14wBBh-Fm2qMN4bkugMntWIMgYUeInd9LrruCPxfuRw2UUTMpjqX6Uhd3m9uejFKORb40_hXw=w1366-h644)
+![vims/info](http://oocran.dynu.com/assets/vims/info-7c3c19c6697cbb97f2d2be0ac9d66ecd97319792fdd3ba605b78954c3e213fc5.png)
+![vims/credentials](http://oocran.dynu.com/assets/vims/credentials-5bdb78cb41e08703a1905476e29d4d7b70c08fc6f9e1f28f16879bc4da570520.png)
 
 Finally, click on the "Add" button.
 
 You can check the results and the available VIMs in the VIM subsection:
-![add](https://lh3.googleusercontent.com/pylcLlmQQMmhAtT1oIjIk1JonAJ5FjhgvsqVdlSVEP0fObaX1xlpo3hRy3ZmNOQpZOD6krvnm_icihQ=w1366-h644) 
+![vim/add](http://oocran.dynu.com/assets/vims/add-09edfced70033a67afa59ed6e22d3af5181dfe8fa31962268533522b8f53d1b0.png) 
