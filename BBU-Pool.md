@@ -6,10 +6,10 @@ In this quick tutorial we will show you how to get started and deploy a BBU pool
 ## Steps
 Log in the OOCRAN webpage and click on the "BBU" subsection, then select the scenario where the BBUs will provide the service. The next step is to create a new Network Service. Click on the "Add Pool", and choose the name and one of the template files that can be found in the examples folder.
 
-![add]()
+![get_started/bbu_pool](http://oocran.dynu.com/assets/get_started/bbu_pool-2f710d5ce402cfd267b0d955cdc52d701be874ede83fa329686bc284c52e810c.png)
 
 The final step is to launch the NS by clicking on "Launch". The creation process can take a long time depending on the libraries and if OOCRAN has created a snapshot before. Once the NS is running the price of the infrastructure will be increased and you can check the details of the NS and its BBU by clicking on the details button.
 
-![frequecencies]()
+![get_started/bbupool_frec](http://oocran.dynu.com/assets/get_started/bbupool_frec-972aabbd60518a9310c511a69a0f689fdf9f874f19d1cb1fe23fa652061ed9c6.png)
 
-![details]()  
+![get_started/bbupool_list](http://oocran.dynu.com/assets/get_started/bbupool_list-b357376e402b6ab46be9afe8fe7512891fba8cd7be0856b552275bb4ae7ebbd7.png)  
