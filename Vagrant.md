@@ -9,9 +9,9 @@ The features that OOCRAN can offer with Vagrant are:
 
 ## Deploy NS on a local environment
 This procedure starts when the Infrastructure Provider creates a new Operator. Select Vagrant as the VNFM and the desired Hypervisor in the Operator creation form.
-![info](https://lh6.googleusercontent.com/vDzSbsmFBfbHspN3lnCVeAidyo1GnqVkdFJprWII98j5iSIqaiqHiBEWwHlkgdyev2ST6_AwkejbUjw=w1366-h644)
+![info](http://oocran.dynu.com/assets/vims/info-7c3c19c6697cbb97f2d2be0ac9d66ecd97319792fdd3ba605b78954c3e213fc5.png)
 
 Then, click on "Add Operator"
 
 You can check the results in the Operators list.
-![add](https://lh6.googleusercontent.com/mdGw0l_fHL0sh6gvZlaAx9ZF6ZposdRgPF1jfKn4rNHn6-vFMthVvCn8MRfHeduWUZrmI82V6T2yhDs=w1366-h644) 
+![add](http://oocran.dynu.com/assets/vims/add-09edfced70033a67afa59ed6e22d3af5181dfe8fa31962268533522b8f53d1b0.png) 
