@@ -21,15 +21,15 @@ We provide a simple example to test this functionality. You can find the necessa
 
 Now, start the Grafana server using the following command: ```sudo service grafana-server start```. Next, open your browser of choice and navigate to the Grafana server url, normally [www.localhost:3000](http://www.localhost:3000). Log in using ```admin``` for username and password.
 
-![data_source](https://lh3.googleusercontent.com/NXM2qzinHFrdXXxCsvAnbUbKD1vFXYUnaMRh0QI-fheGWJtd7oR8aSt0pTpE_MYLgbr7_y8ny0vKei8=w1366-h644)
+![data_source](http://oocran.dynu.com/assets/grafana/data_source-bdd3a3090a367edbaf5adc0f028902f0e27aa0e5638fe5959bcb29157bd087d9.png)
 
 Then, create a new data source on grafana and change the name of the database:
-![create](https://lh4.googleusercontent.com/FpEJWpVrLtvZRMrpbBnfhodhBjS4szQmeUm86QRKUlt3iPkgNQWTXOWcCXyEcecPalZmsrC4c5rLrDg=w1366-h644)
+![create](http://oocran.dynu.com/assets/grafana/create-e02bf8aac999d95cebed72fd19ec33eda19cef19f0259199d6768b44b1ce9850.png)
 
 Next, create a new dashboard and import the template.json file that we provide; click on the name of the data source->import
-![import](https://lh3.googleusercontent.com/UPdJ7mJuz3egvg7UwwfEc8IhOe5iu1kOcEJ22Vym51dK2woRYmFhNsmXuT9aG77EJmjtVz8G_t_losY=w1366-h644) 
+![import](http://oocran.dynu.com/assets/grafana/import-1ce834a385bb7a0d98296c212601f80a15bf90498fc97d455f5e79d9707a55e9.png) 
 
 The last step is to change the name of the input source as in the following image by clicking on the name of the graph->edit
-![change](https://lh5.googleusercontent.com/Qkgt4fOK4v835tOB2IOO2jqywVIJUe-vKidRg-P-e1zW9XgYHh5MAPex07l5HM1MOl1F7Zbx9N0aPxE=w1366-h644)
+![change](http://oocran.dynu.com/assets/grafana/change-95cee5a9cde64df8f76360a9b4e7f2d69cd9317f6428c12a42aad6f6fb3a4c93.png)
 
-![example](https://lh4.googleusercontent.com/dKqLgmq6WOt14tq5ci87B63v6IDRyjBf79PIR2Ke2BGAt10pd0HTZjX5bZYZy7Dbl1JmUMo_pgsGLcE=w1366-h644) 
+![example](http://oocran.dynu.com/assets/grafana/example-304ba6a51ba811124e86736c4845ddc1327277cfb6cc33ad7a1390833e1958ee.png) 
