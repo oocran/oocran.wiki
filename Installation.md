@@ -31,7 +31,7 @@ In both cases the following dependencies are required:
 Those components are typically installed as part of the bootstrap installation scripts provided.
 ~~~
 cd oocran
-./oocran dependencies
+./oocran install dependencies
 ~~~
 
 ## Technical Requirements
@@ -46,7 +46,7 @@ source bin/active
 Download the OOCRAN source code into the virtualenv or your path of choice and execute the following commands:
 ~~~
 cd oocran/
-./oocran install
+./oocran install server
 ~~~
 ## Launch
 Then you can launch OOCRAN by executing:
