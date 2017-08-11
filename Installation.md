@@ -46,6 +46,7 @@ source bin/active
 Download the OOCRAN source code into the virtualenv or your path of choice and execute the following commands:
 ~~~
 cd oocran/
+./oocran install dependencies
 ./oocran install server
 ~~~
 ## Launch
