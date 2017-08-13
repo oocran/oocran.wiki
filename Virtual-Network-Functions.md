@@ -7,7 +7,8 @@ The creation of a new VNF is very simple, move to the VNF catalog and click to "
 On the first tab just choose the VNF name and if you want write some notes about the VNF characteristics on the descriptions. 
 ![vnf/info](http://oocran.dynu.com/assets/vnf/info-9ce0855084bc1ed9505b1ecbe5cc74b7ad1b7afcfd70e893e6b10098e0959aea.png)
 
-On the Hardware tab, define the characteristics on the VM hardware: number oof CPU, RAM and Disc storage. 
+On the Hardware tab, define the characteristics on the VM hardware: number of CPU, RAM and Disc storage.
+ 
 ![vnf/hard](http://oocran.dynu.com/assets/vnf/vnf-f1ac6e9027d6970819885d0468e22f470a085c0c0f168fc98b2b405d7693ece8.png)
 
 On the Image tab, you must select first of all the provider. Several options are available (OpenStack, KVM, ...), once you choose the provider a new field will appear. Into that field scroll down and select one Image.   
