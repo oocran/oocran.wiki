@@ -46,7 +46,6 @@ source bin/active
 Download the OOCRAN source code into the virtualenv or your path of choice and execute the following commands:
 ~~~
 cd oocran/
-./oocran install dependencies
 ./oocran install server
 ~~~
 ## Launch
@@ -60,6 +59,6 @@ On your browser of choice introduce the following url [http://localhost:8000](ht
  the default credentials are:
 ~~~
 username: admin
-password: oocran
+password: admin
 ~~~
 Once OOCRAN is running you can start to test it! Follow the instructions on the [Get started page](https://github.com/oocran/oocran/wiki/Get-Started)!
