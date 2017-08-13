@@ -11,7 +11,7 @@ Even if InP and Operators have different dedicated tutorials, the InP can also c
 - Create a new [Network Service](https://github.com/oocran/oocran/wiki/BUU-Pool) (NS)
 - [Monitor](https://github.com/oocran/oocran/wiki/Grafana-template) the VNF resources
 - Create a new [Scheduler](https://github.com/oocran/oocran/wiki/Scheduler)
-- Create a new [Alarm](https://github.com/oocran/oocran/wiki/Alarm)
+- Create a new [Alert](https://github.com/oocran/oocran/wiki/Alarm)
 
 ## Infrastructure Provider
 
