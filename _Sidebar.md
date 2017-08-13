@@ -34,7 +34,3 @@
 **Infrastructure**
 
 * [OPNFV](https://github.com/oocran/oocran/wiki/VIM-(OPNFV))
-
-**Developement**
-
-* [Created new NS](https://github.com/oocran/oocran/wiki/Create_NS)
