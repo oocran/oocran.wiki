@@ -29,7 +29,7 @@
 
 * [OpenStack](https://github.com/oocran/oocran/wiki/OpenStack)
 * [AWS](https://github.com/oocran/oocran/wiki/AWS)
-* [GCE](https://github.com/oocran/oocran/wiki/OpenStack)
+* [GCE](https://github.com/oocran/oocran/wiki/Google-Cloud-Engine)
 
 **Infrastructure**
 
