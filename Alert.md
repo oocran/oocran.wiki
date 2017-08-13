@@ -4,11 +4,11 @@ OOCRAN allows to trigger alerts that apply changes on the network. This alerts c
 ## Create an Alert for a BBU Pool
 Move in Pools->Scenarios and click on the "Alert" tab. Then click on "Add" and fill in the form writing the name and a small description of the propose of this alert.
 
-[alert/info]
+![info](http://oocran.dynu.com/assets/alert/info-a1d37da744915ef154322d0512b841323fc6c1e5f204514a3cfb05fe7523e1c6.png)
 
 Then click to "Details" and select the NS and the action.
 
-[alert/details]
+![details](http://oocran.dynu.com/assets/alert/details-d570c1ed7d6af15082b4bab1e885b3af4faa077df441f6de4c6c549bf6e3c3f2.png)
 
 
 ## Create an Alert for a NVF
@@ -20,4 +20,4 @@ Once the Alert is created, you must copy the identify allocated on the details o
 {uuid:<uuid>,name:<name>,passw:<password>}
 '''     
 
-{alert/uuid}   
+![uuid](http://oocran.dynu.com/assets/alert/list-b2c1813c56e2e7c7e024902b7a966a3b06e26e7689f1df0c9e81b919c80cb854.png)   
