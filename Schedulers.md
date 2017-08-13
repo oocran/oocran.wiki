@@ -13,7 +13,7 @@ The next step is to define the scheduler, click on "Details" and complete all th
 
 You can check if the scheduler was well define on the "Schedulers" tab or just take a look on the Pools-> Scenario.
 
-![list] (http://oocran.dynu.com/assets/schedulers/created-28142a1b1f9f35b928d566672ab764dd5cdb3a670f080236980ffc2b4d19f956.png)
+![list](http://oocran.dynu.com/assets/schedulers/created-28142a1b1f9f35b928d566672ab764dd5cdb3a670f080236980ffc2b4d19f956.png)
 
 ## Create a new Scheduler for NVF/s
 Move in Pools->Scenario, once there click on the interested pool. Then click on "Schedulers" tab and "Add". On the first tab "Information" complete the fields.
