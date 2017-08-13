@@ -1,5 +1,5 @@
 ### What is OOCRAN?
-OOCRAN is an implementation of the NFV MANO architecture, designed for wireless communications and provided by the NLnet foundation, that introduces the management of the radio spectrum. A running OpenStack cluster is necessary (tested on Mitaka release).
+OOCRAN is an implementation of the NFV MANO architecture, designed for wireless communications and provided by the NLnet foundation, that introduces the management of the radio spectrum. A running OpenStack cluster is necessary (tested on Newton release).
 
 ### Features
 * Computational resources and Radio Spectrum Sharing.
