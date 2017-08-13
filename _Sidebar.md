@@ -28,6 +28,8 @@
 **Register VIM**
 
 * [OpenStack](https://github.com/oocran/oocran/wiki/OpenStack)
+* [AWS](https://github.com/oocran/oocran/wiki/AWS)
+* [GCE](https://github.com/oocran/oocran/wiki/OpenStack)
 
 **Infrastructure**
 
