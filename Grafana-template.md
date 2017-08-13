@@ -22,7 +22,8 @@ Now, start the Grafana server using the following command: ```sudo service grafa
 
 ![data_source](http://oocran.dynu.com/assets/grafana/data_source-bdd3a3090a367edbaf5adc0f028902f0e27aa0e5638fe5959bcb29157bd087d9.png)
 
-Then, create a new data source on grafana and change the name of the database:
+Then, create a new data source on grafana and change the parameters according to the informations of the VNF. You can check this infomation on the Pools->Scenario and clicking on the in use pool:
+
 ![create](http://oocran.dynu.com/assets/grafana/create-e02bf8aac999d95cebed72fd19ec33eda19cef19f0259199d6768b44b1ce9850.png)
 
 Next, create a new dashboard and import the template.json file that we provide; click on the name of the data source->import
