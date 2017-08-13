@@ -8,7 +8,7 @@ On the nav side bar under the Catalog section click on Scripts.
 In the next page you can check the available scripts and create new ones. Take into account that the Infrastructure Provider can make public scripts available in order to interconnect the VNF with external hardware. On the other hand, the scripts uploaded by the Operator will remain private.
 ![list](http://oocran.dynu.com/assets/libraries/list-1bd08daf07ddd67c3e690ed95f9a99f139d5b1957ba66ce421dda02b678b6ad6.png)
 
-### Upload a new Library
+### Upload a new Script
 First of all, click on "Create" and the following window will appear. In this section you can write the name and description of the script. 
 ![info](http://oocran.dynu.com/assets/libraries/info-65d55ad2b5f4bf81d74e009b97ff0fc23893ae3d92247d39abfb5d294186cbe1.png)
 
