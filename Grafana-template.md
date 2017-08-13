@@ -15,7 +15,7 @@ We provide a simple example to test this functionality. You can find the necessa
 ### Steps
 - Create a new script that contains the ```monitor.py``` file, following this [documentation](https://github.com/oocran/oocran/wiki/Libreries).
 - Create a new VNF and upload the monitor.py file, following this [documentation](https://github.com/oocran/oocran/wiki/Virtual-Network-Functions)
-- Launch a new Network Service (NS), in the example we will use a BBU pool composed by one VNF, following this [documentation]()
+- Launch a new Network Service (NS), in the example we will use a BBU pool composed by one VNF, following this [documentation](https://github.com/oocran/oocran/wiki/BBU-Pool)
 - Once the NS is running, check the details of the Network Virtual Function. In this page you can find the database name where the samples are stored.
 
 Now, start the Grafana server using the following command: ```sudo service grafana-server start```. Next, open your browser of choice and navigate to the Grafana server url, normally [www.localhost:3000](http://www.localhost:3000). Log in using ```admin``` for username and password.
