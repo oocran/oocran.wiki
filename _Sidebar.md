@@ -13,6 +13,8 @@
 **Create Network Services (NS)**
 
 * [BBU Pool](https://github.com/oocran/oocran/wiki/BBU-Pool)
+* [Schedulers](https://github.com/oocran/oocran/wiki/BBU-Pool)
+* [Alarms](https://github.com/oocran/oocran/wiki/BBU-Pool)
 
 **Monitoring**
 
