@@ -9,11 +9,13 @@ In order to create a new Operator, log in OOCRAN as `admin`, password `admin` an
 Then, click on "Create" and configure the following fields in the pop-up windows:
 
 Full in the fields of the form.
+
 ![info](http://oocran.dynu.com/assets/operators/info-3ddfd0672ea6d6249bcc915c2c847c23e21a2c32a5f60ff4e307bdad10bf3080.png)
 
 Finally, click on the "Add" button.
 
-Depending of the number of available VIMs the creation of the Operator can take much time, you will know when the creation is done check the colour of the state.  
+Depending of the number of available VIMs the creation of the Operator can take much time, you will know when the creation is done check the colour of the state.
+  
 ![add](http://oocran.dynu.com/assets/operators/add-5b7ebb318c1fc2b679136310e3f5dc4431fe0ecae552ff8b4410472a9a979a22.png)
 
  
