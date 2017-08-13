@@ -14,7 +14,7 @@
 
 * [BBU Pool](https://github.com/oocran/oocran/wiki/BBU-Pool)
 * [Schedulers](https://github.com/oocran/oocran/wiki/Schedulers)
-* [Alert](https://github.com/oocran/oocran/wiki/Alarms)
+* [Alert](https://github.com/oocran/oocran/wiki/Alert)
 
 **Monitoring**
 
