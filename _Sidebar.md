@@ -26,7 +26,6 @@
 **Register VIM**
 
 * [OpenStack](https://github.com/oocran/oocran/wiki/OpenStack)
-* [Vagrant](https://github.com/oocran/oocran/wiki/Vagrant)
 
 **Infrastructure**
 
