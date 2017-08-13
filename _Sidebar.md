@@ -6,7 +6,7 @@
 
 **Create Catalog**
 
-* [Libraries](https://github.com/oocran/oocran/wiki/Libraries)
+* [Scripts](https://github.com/oocran/oocran/wiki/Libraries)
 * [Network Functions](https://github.com/oocran/oocran/wiki/Network-Function)
 * [Virtual Network Functions](https://github.com/oocran/oocran/wiki/Virtual-Network-Functions)
 * [Images](https://github.com/oocran/oocran/wiki/Images)
