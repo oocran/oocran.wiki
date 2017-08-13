@@ -11,7 +11,7 @@ Even if InP and Operators have different dedicated tutorials, the InP can also c
 - Create a new [Network Service](https://github.com/oocran/oocran/wiki/BUU-Pool) (NS)
 - [Monitor](https://github.com/oocran/oocran/wiki/Grafana-template) the VNF resources
 - Create a new [Scheduler](https://github.com/oocran/oocran/wiki/Scheduler)
-- Create a new [Network Service](https://github.com/oocran/oocran/wiki/NS) (NS)
+- Create a new [Alarm](https://github.com/oocran/oocran/wiki/Alarm)
 
 ## Infrastructure Provider
 
@@ -21,5 +21,5 @@ Even if InP and Operators have different dedicated tutorials, the InP can also c
 - Register new [Images](https://github.com/oocran/oocran/wiki/Images)
 - Register new OpenStack instance as a [Virtual Infrastructure Management](https://github.com/oocran/oocran/wiki/Openstack) (VIM)
 - Register new AWS instance as a [Virtual Infrastructure Management](https://github.com/oocran/oocran/wiki/AWS) 
-- Register new GCE instance as a [Virtual Infrastructure Management](https://github.com/oocran/oocran/wiki/Openstack) 
+- Register new GCE instance as a [Virtual Infrastructure Management](https://github.com/oocran/oocran/wiki/Google-Cloud-Engine) 
 - Install OpenStack with [OPNFV](https://github.com/oocran/oocran/wiki/VIM-(OPNFV))
