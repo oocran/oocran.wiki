@@ -8,8 +8,8 @@
 
 * [Scripts](https://github.com/oocran/oocran/wiki/Libraries)
 * [Network Functions](https://github.com/oocran/oocran/wiki/Network-Function)
-* [Virtual Network Functions](https://github.com/oocran/oocran/wiki/Virtual-Network-Functions)
 * [Images](https://github.com/oocran/oocran/wiki/Images)
+* [Virtual Network Functions](https://github.com/oocran/oocran/wiki/Virtual-Network-Functions)
 
 **Create Network Services (NS)**
 
