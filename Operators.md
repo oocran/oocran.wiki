@@ -8,7 +8,7 @@ In order to create a new Operator, log in OOCRAN as `admin`, password `admin` an
 
 Then, click on "Create" and configure the following fields in the pop-up windows:
 
-If the Operator will deploy its Network services on a cloud, select Heat as the VNFM.
+Full in the fields of the form.
 ![info](http://oocran.dynu.com/assets/operators/info-3ddfd0672ea6d6249bcc915c2c847c23e21a2c32a5f60ff4e307bdad10bf3080.png)
 
 Finally, click on the "Add" button.
