@@ -16,8 +16,8 @@ The creation of an alert by a NVF or a group of NVFs is quite similar to the pre
 
 ## Trigger the Alert
 Once the Alert is created, you must copy the identify allocated on the details of the alerts. In order to activate the alert is necessary to send a POST request to: http://localhost:8000/alerts/listener. The POST have to contain the following structure:
-'''
+~~~
 {uuid:<uuid>,name:<name>,passw:<password>}
-'''     
+~~~    
 
 ![uuid](http://oocran.dynu.com/assets/alert/list-b2c1813c56e2e7c7e024902b7a966a3b06e26e7689f1df0c9e81b919c80cb854.png)   
