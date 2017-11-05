@@ -10,7 +10,7 @@ Red Hat and CentOS users can install the latest stable version of OOCRAN using t
 sudo rpm -ivh oocran_4.0.2.rpm
 ~~~
 
-##Considerations
+## Considerations
 You can run OOCRAN using the following command into the terminal:
 ~~~
 $ oocran start localhost:8000
