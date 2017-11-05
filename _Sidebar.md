@@ -3,6 +3,7 @@
 * [Home](https://github.com/oocran/oocran/wiki)
 * [Installation](https://github.com/oocran/oocran/wiki/Installation)
 * [Getting Started](https://github.com/oocran/oocran/wiki/Getting-Started)
+* [Packages](https://github.com/oocran/oocran/wiki/Packages)
 
 **Create Catalog**
 
