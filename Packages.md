@@ -17,4 +17,4 @@ $ oocran start localhost:8000
 ~~~
 Change localhost for the IP of your server and the port if you want.
 
-The OOCRAN will be save on the ~~~/var/logs/oocran~~~
+The OOCRAN will be save on the `/var/logs/oocran`
