@@ -27,11 +27,13 @@ git clone https://github.com/oocran/oocran.git
 In both cases the following dependencies are required:
 * `RabbitMQ` for the queue management.
 * `MySQL` as a database for storage (other databases are compatible, too).
-
-Those components are typically installed as part of the bootstrap installation scripts provided.
+### Debian and Ubuntu
+Run the following commands:
 ~~~
-cd oocran
-./oocran install dependencies
+$ influx  -execute "CREATE USER admin WITH PASSWORD 'admin' WITH ALL PRIVILEGES"
+$ sudo rabbitmqctl set_permissions -p oocran oocran ".*" ".*" ".*"
+$ sudo rabbitmqctl add_user oocran oocran
+$ sudo rabbitmqctl add_vhost oocran
 ~~~
 
 ## Technical Requirements
@@ -40,18 +42,18 @@ In order to execute OOCRAN it is necessary at least one Virtualized Infrastructu
 ## Installation
 Once dependencies are correctly installed you can proceed to install OOCRAN. If you are interested in installing it on a virtualenv please follow these steps, otherwise skip the first instructions:
 ~~~
-virtualenv oocran
-source bin/active
+$ virtualenv oocran
+$ source bin/active
 ~~~
 Download the OOCRAN source code into the virtualenv or your path of choice and execute the following commands:
 ~~~
-cd oocran/
-./oocran install server
+$ cd oocran/
+$ python setup.py install
 ~~~
 ## Launch
 Then you can launch OOCRAN by executing:
 ~~~
-./oocran start localhost:8000
+$ oocran start localhost:8000
 ~~~
 
 ## Interact with OOCRAN
