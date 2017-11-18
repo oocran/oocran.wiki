@@ -35,6 +35,14 @@ $ sudo rabbitmqctl set_permissions -p oocran oocran ".*" ".*" ".*"
 $ sudo rabbitmqctl add_user oocran oocran
 $ sudo rabbitmqctl add_vhost oocran
 ~~~
+### Fedora and Centos
+Run the following commands:
+~~~
+$ influx  -execute "CREATE USER admin WITH PASSWORD 'admin' WITH ALL PRIVILEGES"
+$ rabbitmqctl add_user oocran oocran 
+$ rabbitmqctl add_vhost oocran 
+$ rabbitmqctl set_permissions -p oocran oocran ".*" ".*" ".*"
+~~~
 
 ## Technical Requirements
 In order to execute OOCRAN it is necessary at least one Virtualized Infrastructure Manager (VIM). OOCRAN provides APIs for the interaction with OpenStack (>= release Mitaka). The installation of OpenStack can be done following the [OpenStack manual](https://docs.openstack.org/mitaka/install-guide-ubuntu/index.html) or using [OPNFV](https://www.opnfv.org/software/downloads).  
