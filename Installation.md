@@ -27,6 +27,7 @@ git clone https://github.com/oocran/oocran.git
 In both cases the following dependencies are required:
 * `RabbitMQ` for the queue management.
 * `MySQL` as a database for storage (other databases are compatible, too).
+* `Vagrant` for the VM ceation.
 
 ## Technical Requirements
 In order to execute OOCRAN it is necessary at least one Virtualized Infrastructure Manager (VIM). OOCRAN provides APIs for the interaction with OpenStack (>= release Mitaka). The installation of OpenStack can be done following the [OpenStack manual](https://docs.openstack.org/mitaka/install-guide-ubuntu/index.html) or using [OPNFV](https://www.opnfv.org/software/downloads).  
